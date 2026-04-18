@@ -1,0 +1,26 @@
+{
+  "overview": "A high-end, conversion-focused real estate website for Royal Siyaram Estate in New Delhi. Positions the brand as the dominant property expert in South Delhi with a modern luxury design, trust-building sections, and mobile-first experience featuring sticky WhatsApp/call buttons.",
+  "features": [
+    "Premium hero with search bar and trust badges",
+    "Trust stats: 500+ deals, 15+ years, ₹500 Cr+ transactions",
+    "Featured properties grid with hardcoded sample listings",
+    "Location authority section for South Delhi key areas",
+    "Services overview: buying, renting, leasing, consulting",
+    "Live deals / recent activity feed",
+    "Client testimonials carousel",
+    "Strong CTA section",
+    "Contact section with address, phone, WhatsApp",
+    "Mobile-first with sticky call/WhatsApp bottom bar"
+  ],
+  "category": "real-estate",
+  "tags": [
+    "real-estate",
+    "landing-page",
+    "luxury",
+    "south-delhi",
+    "property",
+    "mobile-first",
+    "conversion"
+  ],
+  "last_updated": "2026-04-18T07:19:51.241Z"
+}

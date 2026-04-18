@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Instrument Serif";
+    --font-body: "DM Sans";
+    --font-mono: "Geist Mono";
+    --radius: 0.5rem;
+
+    --background: 0.12 0 0;
+    --foreground: 0.96 0 0;
+    --card: 0.18 0 0;
+    --card-foreground: 0.96 0 0;
+    --popover: 0.22 0 0;
+    --popover-foreground: 0.96 0 0;
+
+    --primary: 0.62 0.15 85;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.22 0 0;
+    --secondary-foreground: 0.85 0 0;
+    --muted: 0.22 0 0;
+    --muted-foreground: 0.55 0 0;
+
+    --accent: 0.62 0.15 85;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.96 0 0;
+
+    --border: 0.28 0.02 85;
+    --input: 0.24 0 0;
+    --ring: 0.62 0.15 85;
+
+    --chart-1: 0.65 0.18 152;
+    --chart-2: 0.62 0.15 85;
+    --chart-3: 0.57 0.14 271;
+    --chart-4: 0.72 0.16 55;
+    --chart-5: 0.68 0.14 41;
+
+    --sidebar: 0.18 0 0;
+    --sidebar-foreground: 0.96 0 0;
+    --sidebar-primary: 0.62 0.15 85;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.22 0 0;
+    --sidebar-accent-foreground: 0.85 0 0;
+    --sidebar-border: 0.28 0.02 85;
+    --sidebar-ring: 0.62 0.15 85;
+
+    --color-whatsapp: #25d366;
+  }
+
+  .dark {
+    --background: 0.12 0 0;
+    --foreground: 0.96 0 0;
+    --card: 0.18 0 0;
+    --card-foreground: 0.96 0 0;
+    --popover: 0.22 0 0;
+    --popover-foreground: 0.96 0 0;
+
+    --primary: 0.62 0.15 85;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.22 0 0;
+    --secondary-foreground: 0.85 0 0;
+    --muted: 0.22 0 0;
+    --muted-foreground: 0.55 0 0;
+
+    --accent: 0.62 0.15 85;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.96 0 0;
+
+    --border: 0.28 0.02 85;
+    --input: 0.24 0 0;
+    --ring: 0.62 0.15 85;
+
+    --chart-1: 0.65 0.18 152;
+    --chart-2: 0.62 0.15 85;
+    --chart-3: 0.57 0.14 271;
+    --chart-4: 0.72 0.16 55;
+    --chart-5: 0.68 0.14 41;
+
+    --sidebar: 0.18 0 0;
+    --sidebar-foreground: 0.96 0 0;
+    --sidebar-primary: 0.62 0.15 85;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.22 0 0;
+    --sidebar-accent-foreground: 0.85 0 0;
+    --sidebar-border: 0.28 0.02 85;
+    --sidebar-ring: 0.62 0.15 85;
+
+    --color-whatsapp: #25d366;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/assets/fonts/InstrumentSerif-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/assets/fonts/InstrumentSerif-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .text-accent-gold {
+    @apply text-accent;
+  }
+
+  .border-accent-gold {
+    @apply border-accent;
+  }
+
+  .shadow-luxury {
+    box-shadow: 0 4px 12px oklch(0 0 0 / 0.25);
+  }
+
+  .shadow-subtle {
+    box-shadow: 0 2px 4px oklch(0 0 0 / 0.1);
+  }
+}
