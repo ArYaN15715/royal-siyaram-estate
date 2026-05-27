@@ -2,19 +2,23 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
+  { label: "Home", href: "#hero" },
   { label: "Properties", href: "#properties" },
-  { label: "Locations", href: "#locations" },
-  { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Construction", href: "#construction" },
+  { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ];
 
-interface NavbarProps {
-  scrolled: boolean;
-}
-
-export function Navbar({ scrolled }: NavbarProps) {
+export function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 60);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   useEffect(() => {
     const handleResize = () => {
@@ -32,9 +36,9 @@ export function Navbar({ scrolled }: NavbarProps) {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-40 transition-smooth ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-card border-b border-border shadow-luxury"
+          ? "backdrop-blur-xl bg-black/85 border-b border-[#C9A84C]/10"
           : "bg-transparent"
       }`}
       data-ocid="navbar"
@@ -44,16 +48,16 @@ export function Navbar({ scrolled }: NavbarProps) {
           {/* Logo */}
           <button
             type="button"
-            className="flex flex-col leading-tight text-left"
-            onClick={() => handleNavClick("#home")}
+            className="flex items-baseline gap-1 text-left"
+            onClick={() => handleNavClick("#hero")}
             data-ocid="navbar_logo"
-            aria-label="Royal Siyaram Estate – Home"
+            aria-label="Yeole Properties – Home"
           >
-            <span className="font-display text-lg md:text-xl text-foreground tracking-tight">
-              Royal Siyaram
+            <span className="font-display text-lg md:text-xl text-[#C9A84C] font-bold tracking-tight">
+              YEOLE
             </span>
-            <span className="font-body text-xs text-accent uppercase tracking-[0.2em]">
-              Estate
+            <span className="font-body text-xs md:text-sm text-white uppercase tracking-[0.15em]">
+              PROPERTIES
             </span>
           </button>
 
@@ -67,26 +71,26 @@ export function Navbar({ scrolled }: NavbarProps) {
                 key={link.href}
                 type="button"
                 onClick={() => handleNavClick(link.href)}
-                className="font-body text-sm text-muted-foreground hover:text-foreground transition-smooth"
+                className="font-body text-sm text-white/70 hover:text-[#C9A84C] transition-colors duration-200"
                 data-ocid={`nav_link_${link.label.toLowerCase()}`}
               >
                 {link.label}
               </button>
             ))}
-            <a
-              href="tel:9818077956"
-              className="font-body text-sm font-medium px-4 py-2 rounded border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-smooth"
+            <button
+              type="button"
+              onClick={() => handleNavClick("#contact")}
+              className="font-body text-sm font-semibold px-5 py-2 bg-[#C9A84C] text-black rounded hover:bg-[#D4AF37] transition-colors duration-200"
               data-ocid="navbar_cta_button"
-              aria-label="Call 9818077956"
             >
-              Call: 9818077956
-            </a>
+              Book Site Visit
+            </button>
           </nav>
 
           {/* Mobile Hamburger */}
           <button
             type="button"
-            className="md:hidden p-2 text-foreground rounded transition-smooth hover:bg-muted"
+            className="md:hidden p-2 text-white rounded transition-colors duration-200 hover:bg-white/10"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
@@ -103,7 +107,7 @@ export function Navbar({ scrolled }: NavbarProps) {
         {/* Mobile Menu */}
         {menuOpen && (
           <nav
-            className="md:hidden border-t border-border bg-card pb-4 animate-fade-in"
+            className="md:hidden border-t border-[#C9A84C]/10 bg-black/95 backdrop-blur-xl pb-4 animate-fade-in"
             aria-label="Mobile navigation"
             data-ocid="mobile_menu"
           >
@@ -112,12 +116,22 @@ export function Navbar({ scrolled }: NavbarProps) {
                 key={link.href}
                 type="button"
                 onClick={() => handleNavClick(link.href)}
-                className="block w-full text-left px-4 py-3 font-body text-sm text-muted-foreground hover:text-foreground hover:bg-muted transition-smooth"
+                className="block w-full text-left px-4 py-3 font-body text-sm text-white/70 hover:text-[#C9A84C] hover:bg-white/5 transition-colors duration-200"
                 data-ocid={`mobile_nav_link_${link.label.toLowerCase()}`}
               >
                 {link.label}
               </button>
             ))}
+            <div className="px-4 pt-2">
+              <button
+                type="button"
+                onClick={() => handleNavClick("#contact")}
+                className="w-full font-body text-sm font-semibold px-5 py-2.5 bg-[#C9A84C] text-black rounded hover:bg-[#D4AF37] transition-colors duration-200"
+                data-ocid="mobile_nav_cta_button"
+              >
+                Book Site Visit
+              </button>
+            </div>
           </nav>
         )}
       </div>

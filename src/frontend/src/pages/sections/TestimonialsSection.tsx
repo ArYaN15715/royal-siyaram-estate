@@ -1,4 +1,6 @@
 import { motion } from "motion/react";
+import React, { useState, useEffect, useRef } from "react";
+
 import { testimonials } from "../../data/testimonials";
 
 const STAR_KEYS = ["s1", "s2", "s3", "s4", "s5"];
@@ -9,7 +11,7 @@ function StarRating({ rating }: { rating: number }) {
       {STAR_KEYS.map((k, i) => (
         <svg
           key={k}
-          className={`w-4 h-4 ${i < rating ? "text-accent" : "text-muted"}`}
+          className={`w-4 h-4 ${i < rating ? "text-[#C9A84C]" : "text-gray-300"}`}
           fill="currentColor"
           viewBox="0 0 20 20"
           aria-hidden="true"
@@ -22,88 +24,124 @@ function StarRating({ rating }: { rating: number }) {
 }
 
 export function TestimonialsSection() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+
+  const visibleCount =
+    typeof window !== "undefined" && window.innerWidth >= 768 ? 3 : 1;
+  const maxIndex = Math.max(0, testimonials.length - visibleCount);
+
+  useEffect(() => {
+    intervalRef.current = setInterval(() => {
+      setCurrentIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
+    }, 4000);
+
+    return () => {
+      if (intervalRef.current) clearInterval(intervalRef.current);
+    };
+  }, [maxIndex]);
+
   return (
     <section
-      className="py-24 md:py-32 bg-background"
+      id="testimonials"
+      className="py-24 md:py-32 bg-[#F8F6F1] overflow-hidden"
       data-ocid="testimonials_section"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Overall rating summary */}
+        {/* Section Header */}
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.45 }}
-          className="mb-10"
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          className="mb-12 text-center"
         >
-          <p className="font-body text-xs uppercase tracking-[0.25em] text-accent mb-3">
-            Client Stories
-          </p>
-          <h2 className="font-display text-4xl md:text-5xl text-foreground mb-4 leading-tight">
-            What Our Clients Say
+          <span className="inline-block text-[#C9A84C] text-xs uppercase tracking-[0.3em] font-body mb-3">
+            CLIENT STORIES
+          </span>
+          <h2 className="font-display text-4xl md:text-5xl text-[#0A0A0A] mb-4 leading-tight">
+            Trusted by Nashik's Most Discerning Property Buyers
           </h2>
-          <div className="flex flex-wrap items-center gap-3 mt-4">
-            <div className="inline-flex items-center gap-3 bg-card border border-border rounded-full px-5 py-2.5">
-              <span className="font-display text-xl text-accent">4.9/5</span>
-              <span className="w-px h-4 bg-border" />
-              <StarRating rating={5} />
-              <span className="w-px h-4 bg-border" />
-              <span className="font-body text-xs text-muted-foreground">
-                127 verified reviews
-              </span>
-            </div>
+          <div className="flex items-center justify-center gap-2 mt-4">
+            <span className="text-2xl font-display text-[#C9A84C]">5.0/5</span>
+            <StarRating rating={5} />
+            <span className="text-sm text-gray-500 ml-2">
+              {testimonials.length}+ verified reviews
+            </span>
           </div>
         </motion.div>
 
-        {/* Testimonials grid — scrollable on mobile */}
-        <div className="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-5 overflow-x-auto md:overflow-visible pb-4 md:pb-0 snap-x snap-mandatory md:snap-none scrollbar-none">
-          {testimonials.map((t, i) => (
+        {/* Carousel */}
+        <div className="relative">
+          <div className="overflow-hidden">
             <motion.div
-              key={t.id}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.45, delay: i * 0.08 }}
-              className="relative flex-shrink-0 w-72 md:w-auto snap-start p-6 bg-card border border-border rounded-xl"
-              data-ocid={`testimonials.item.${i + 1}`}
+              className="flex gap-6"
+              animate={{ x: `-${currentIndex * (100 / visibleCount + 2)}%` }}
+              transition={{ duration: 0.6, ease: "easeInOut" }}
             >
-              {/* Large quote decoration */}
-              <span
-                className="absolute top-4 right-5 font-display text-6xl text-accent opacity-[0.06] leading-none pointer-events-none select-none"
-                aria-hidden="true"
-              >
-                "
-              </span>
-
-              <StarRating rating={t.rating} />
-
-              <p className="font-body text-sm text-muted-foreground leading-relaxed my-4 italic">
-                "{t.review}"
-              </p>
-
-              <div className="flex items-center gap-3 mt-auto">
-                {/* Gradient avatar */}
-                <div
-                  className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 border border-border"
-                  style={{
-                    background: `radial-gradient(circle at 40% 40%, oklch(0.35 0.12 ${t.avatarHue}), oklch(0.18 0.04 ${t.avatarHue}))`,
+              {testimonials.map((t, i) => (
+                <motion.div
+                  key={t.id}
+                  initial={{ opacity: 0, scale: 0.96 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true, margin: "-60px" }}
+                  transition={{
+                    duration: 0.45,
+                    delay: i * 0.06,
+                    ease: "easeOut",
                   }}
+                  className="flex-shrink-0 w-full md:w-[calc(33.333%-1rem)]"
+                  data-ocid={`testimonials.item.${i + 1}`}
                 >
-                  <span className="font-display text-sm text-foreground">
-                    {t.avatarInitials}
-                  </span>
-                </div>
-                <div>
-                  <div className="font-body text-sm font-medium text-foreground">
-                    {t.name}
+                  <div className="bg-white shadow-lg rounded-2xl p-8 border border-gray-100 h-full hover:shadow-xl hover:border-[#C9A84C]/20 transition-all duration-300">
+                    <StarRating rating={t.rating} />
+                    <p className="text-gray-700 italic my-5 leading-relaxed text-sm">
+                      "{t.review}"
+                    </p>
+                    <div className="flex items-center gap-3 mt-auto">
+                      <div
+                        className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 border border-gray-200"
+                        style={{
+                          background: `radial-gradient(circle at 40% 40%, oklch(0.35 0.12 ${t.avatarHue}), oklch(0.18 0.04 ${t.avatarHue}))`,
+                        }}
+                      >
+                        <span className="font-display text-sm text-white">
+                          {t.avatarInitials}
+                        </span>
+                      </div>
+                      <div>
+                        <div className="font-body text-sm font-bold text-[#0A0A0A]">
+                          {t.name}
+                        </div>
+                        <div className="font-body text-xs text-gray-500">
+                          {t.role} · {t.propertyLabel}
+                        </div>
+                      </div>
+                    </div>
                   </div>
-                  <div className="font-body text-xs text-accent">
-                    {t.propertyLabel}
-                  </div>
-                </div>
-              </div>
+                </motion.div>
+              ))}
             </motion.div>
-          ))}
+          </div>
+
+          {/* Dots */}
+          <div className="flex justify-center gap-2 mt-8">
+            {Array.from({ length: maxIndex + 1 }).map((_, i) => (
+              <button
+                // biome-ignore lint/suspicious/noArrayIndexKey: pagination dots are static and order never changes
+                key={`dot-${i}`}
+                type="button"
+                onClick={() => setCurrentIndex(i)}
+                className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                  i === currentIndex
+                    ? "bg-[#C9A84C] w-6"
+                    : "bg-gray-300 hover:bg-gray-400"
+                }`}
+                data-ocid={`testimonials.dot.${i + 1}`}
+                aria-label={`Go to testimonial slide ${i + 1}`}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>

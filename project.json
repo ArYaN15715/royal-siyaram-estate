@@ -1,26 +1,26 @@
 {
-  "overview": "A high-end, conversion-focused real estate website for Royal Siyaram Estate in New Delhi. Positions the brand as the dominant property expert in South Delhi with a modern luxury design, trust-building sections, and mobile-first experience featuring sticky WhatsApp/call buttons.",
+  "overview": "A premium luxury real estate website for Yeole Properties, a builder and consultant firm in Nashik, Maharashtra — designed to generate high-quality property inquiries and position the brand above local brokers.",
   "features": [
-    "Premium hero with search bar and trust badges",
-    "Trust stats: 500+ deals, 15+ years, ₹500 Cr+ transactions",
-    "Featured properties grid with hardcoded sample listings",
-    "Location authority section for South Delhi key areas",
-    "Services overview: buying, renting, leasing, consulting",
-    "Live deals / recent activity feed",
-    "Client testimonials carousel",
-    "Strong CTA section",
-    "Contact section with address, phone, WhatsApp",
-    "Mobile-first with sticky call/WhatsApp bottom bar"
+    "Cinematic hero with trust signals and dual CTAs",
+    "6 featured property cards with hover effects and builder-verified badges",
+    "Builder & Construction Advantage section",
+    "Why Choose Us with glassmorphism cards",
+    "Nashik market authority with 5 location zones",
+    "Auto-scrolling testimonials with gold star ratings",
+    "About section with builder credibility narrative",
+    "Premium inquiry form with frontend validation",
+    "Floating WhatsApp button and sticky mobile CTA bar",
+    "Premium dark footer with 4-column layout"
   ],
-  "category": "real-estate",
+  "category": "landing-page",
   "tags": [
     "real-estate",
-    "landing-page",
     "luxury",
-    "south-delhi",
+    "nashik",
+    "builder",
     "property",
-    "mobile-first",
+    "premium",
     "conversion"
   ],
-  "last_updated": "2026-04-18T07:19:51.241Z"
+  "last_updated": "2026-05-27T05:32:06.234Z"
 }

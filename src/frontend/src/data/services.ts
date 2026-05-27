@@ -4,9 +4,9 @@ export const services: Service[] = [
   {
     id: "svc-001",
     iconName: "Home",
-    title: "Property Purchase",
+    title: "Residential Sales",
     description:
-      "End-to-end assistance sourcing builder floors, apartments, and independent houses across South Delhi's most desirable localities.",
+      "Premium villas, apartments, and independent houses across Nashik's most sought-after residential zones with builder-backed quality assurance.",
     benefit: "Verified listings, transparent pricing, zero hidden fees",
     imageUrl:
       "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=200&q=80",
@@ -15,38 +15,62 @@ export const services: Service[] = [
   },
   {
     id: "svc-002",
-    iconName: "KeyRound",
-    title: "Rental Assistance",
+    iconName: "Building2",
+    title: "Commercial Properties",
     description:
-      "Find the perfect rental property—residential or commercial—with our curated inventory and expert negotiation on your behalf.",
-    benefit: "Quick possession, negotiated rent, hassle-free agreements",
+      "Strategic retail shops, showrooms, and office spaces in Nashik's high-growth commercial corridors with long-term lease support.",
+    benefit: "Prime locations, negotiated terms, fit-out assistance",
     imageUrl:
-      "https://images.unsplash.com/photo-1449844908441-8829872d2607?w=200&q=80",
-    processLabel: "Starting from ₹25,000/mo",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=200&q=80",
+    processLabel: "50+ commercial listings",
     number: "02",
   },
   {
     id: "svc-003",
-    iconName: "Building2",
-    title: "Commercial Leasing",
+    iconName: "MapPin",
+    title: "Plot Sales",
     description:
-      "Strategically placed retail shops, showrooms, and office spaces for businesses looking to establish or expand in South Delhi.",
-    benefit: "High-footfall locations, long-term leases, fit-out support",
+      "NA-approved residential and commercial plots in Nashik's fastest-appreciating investment corridors with clear title verification.",
+    benefit: "Clear titles, NA approval, investment guidance",
     imageUrl:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=200&q=80",
-    processLabel: "50+ commercial properties",
+      "https://images.unsplash.com/photo-1449844908441-8829872d2607?w=200&q=80",
+    processLabel: "Legal verification included",
     number: "03",
   },
   {
     id: "svc-004",
-    iconName: "Handshake",
-    title: "Real Estate Consulting",
+    iconName: "HardHat",
+    title: "Construction Consulting",
     description:
-      "Data-backed market insights and portfolio advisory for investors and families making long-term property decisions in Delhi NCR.",
-    benefit: "Market intelligence, valuation reports, ROI forecasting",
+      "Builder-level expertise for construction projects, material guidance, and quality oversight ensuring your build meets premium standards.",
+    benefit: "Builder expertise, cost optimization, quality checks",
+    imageUrl:
+      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=200&q=80",
+    processLabel: "End-to-end project support",
+    number: "04",
+  },
+  {
+    id: "svc-005",
+    iconName: "TrendingUp",
+    title: "Investment Advisory",
+    description:
+      "Data-driven market insights and portfolio strategy for property investors seeking high-ROI opportunities in Nashik's growth corridors.",
+    benefit: "ROI forecasting, market intelligence, exit planning",
     imageUrl:
       "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=200&q=80",
     processLabel: "Free first consultation",
-    number: "04",
+    number: "05",
+  },
+  {
+    id: "svc-006",
+    iconName: "Globe",
+    title: "NRI Services",
+    description:
+      "Dedicated support for non-resident Indians buying, selling, or managing properties in Nashik with remote documentation and virtual site visits.",
+    benefit: "Remote handling, legal support, repatriation guidance",
+    imageUrl:
+      "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=200&q=80",
+    processLabel: "Complete remote assistance",
+    number: "06",
   },
 ];

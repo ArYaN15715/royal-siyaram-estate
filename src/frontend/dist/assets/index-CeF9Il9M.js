@@ -18504,11 +18504,74 @@ const createLucideIcon = (iconName, iconNode) => {
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
  */
-const __iconNode$k = [
-  ["path", { d: "M5 12h14", key: "1ays0h" }],
-  ["path", { d: "m12 5 7 7-7 7", key: "xquz4c" }]
+const __iconNode$o = [
+  ["path", { d: "M7 7h10v10", key: "1tivn9" }],
+  ["path", { d: "M7 17 17 7", key: "1vkiza" }]
 ];
-const ArrowRight = createLucideIcon("arrow-right", __iconNode$k);
+const ArrowUpRight = createLucideIcon("arrow-up-right", __iconNode$o);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$n = [
+  [
+    "path",
+    {
+      d: "m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526",
+      key: "1yiouv"
+    }
+  ],
+  ["circle", { cx: "12", cy: "8", r: "6", key: "1vp47v" }]
+];
+const Award = createLucideIcon("award", __iconNode$n);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$m = [
+  [
+    "path",
+    {
+      d: "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z",
+      key: "3c2336"
+    }
+  ],
+  ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
+];
+const BadgeCheck = createLucideIcon("badge-check", __iconNode$m);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$l = [
+  ["path", { d: "M2 4v16", key: "vw9hq8" }],
+  ["path", { d: "M2 8h18a2 2 0 0 1 2 2v10", key: "1dgv2r" }],
+  ["path", { d: "M2 17h20", key: "18nfp3" }],
+  ["path", { d: "M6 8v9", key: "1yriud" }]
+];
+const Bed = createLucideIcon("bed", __iconNode$l);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$k = [
+  ["path", { d: "M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z", key: "1b4qmf" }],
+  ["path", { d: "M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2", key: "i71pzd" }],
+  ["path", { d: "M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2", key: "10jefs" }],
+  ["path", { d: "M10 6h4", key: "1itunk" }],
+  ["path", { d: "M10 10h4", key: "tcdvrf" }],
+  ["path", { d: "M10 14h4", key: "kelpxr" }],
+  ["path", { d: "M10 18h4", key: "1ulq68" }]
+];
+const Building2 = createLucideIcon("building-2", __iconNode$k);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18519,13 +18582,15 @@ const __iconNode$j = [
   [
     "path",
     {
-      d: "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z",
-      key: "3c2336"
+      d: "M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2",
+      key: "5owen"
     }
   ],
-  ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
+  ["circle", { cx: "7", cy: "17", r: "2", key: "u2ysq9" }],
+  ["path", { d: "M9 17h6", key: "r8uit2" }],
+  ["circle", { cx: "17", cy: "17", r: "2", key: "axvx0g" }]
 ];
-const BadgeCheck = createLucideIcon("badge-check", __iconNode$j);
+const Car = createLucideIcon("car", __iconNode$j);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18533,15 +18598,10 @@ const BadgeCheck = createLucideIcon("badge-check", __iconNode$j);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$i = [
-  ["path", { d: "M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z", key: "1b4qmf" }],
-  ["path", { d: "M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2", key: "i71pzd" }],
-  ["path", { d: "M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2", key: "10jefs" }],
-  ["path", { d: "M10 6h4", key: "1itunk" }],
-  ["path", { d: "M10 10h4", key: "tcdvrf" }],
-  ["path", { d: "M10 14h4", key: "kelpxr" }],
-  ["path", { d: "M10 18h4", key: "1ulq68" }]
+  ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
+  ["polyline", { points: "12 6 12 12 16 14", key: "68esgv" }]
 ];
-const Building2 = createLucideIcon("building-2", __iconNode$i);
+const Clock = createLucideIcon("clock", __iconNode$i);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18549,28 +18609,6 @@ const Building2 = createLucideIcon("building-2", __iconNode$i);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$h = [
-  ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
-  ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
-];
-const CircleCheck = createLucideIcon("circle-check", __iconNode$h);
-/**
- * @license lucide-react v0.511.0 - ISC
- *
- * This source code is licensed under the ISC license.
- * See the LICENSE file in the root directory of this source tree.
- */
-const __iconNode$g = [
-  ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
-  ["polyline", { points: "12 6 12 12 16 14", key: "68esgv" }]
-];
-const Clock = createLucideIcon("clock", __iconNode$g);
-/**
- * @license lucide-react v0.511.0 - ISC
- *
- * This source code is licensed under the ISC license.
- * See the LICENSE file in the root directory of this source tree.
- */
-const __iconNode$f = [
   [
     "path",
     {
@@ -18580,7 +18618,31 @@ const __iconNode$f = [
   ],
   ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
 ];
-const Eye = createLucideIcon("eye", __iconNode$f);
+const Eye = createLucideIcon("eye", __iconNode$h);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$g = [
+  ["path", { d: "M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z", key: "1rqfz7" }],
+  ["path", { d: "M14 2v4a2 2 0 0 0 2 2h4", key: "tnqrlb" }],
+  ["path", { d: "m9 15 2 2 4-4", key: "1grp1n" }]
+];
+const FileCheck = createLucideIcon("file-check", __iconNode$g);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$f = [
+  ["path", { d: "M6 3h12l4 6-10 13L2 9Z", key: "1pcd5k" }],
+  ["path", { d: "M11 3 8 9l4 13 4-13-3-6", key: "1fcu3u" }],
+  ["path", { d: "M2 9h20", key: "16fsjt" }]
+];
+const Gem = createLucideIcon("gem", __iconNode$f);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18588,19 +18650,15 @@ const Eye = createLucideIcon("eye", __iconNode$f);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$e = [
-  ["path", { d: "m11 17 2 2a1 1 0 1 0 3-3", key: "efffak" }],
   [
     "path",
     {
-      d: "m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4",
-      key: "9pr0kb"
+      d: "M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3",
+      key: "1xhozi"
     }
-  ],
-  ["path", { d: "m21 3 1 11h-2", key: "1tisrp" }],
-  ["path", { d: "M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3", key: "1uvwmv" }],
-  ["path", { d: "M3 4h8", key: "1ep09j" }]
+  ]
 ];
-const Handshake = createLucideIcon("handshake", __iconNode$e);
+const Headphones = createLucideIcon("headphones", __iconNode$e);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18608,22 +18666,6 @@ const Handshake = createLucideIcon("handshake", __iconNode$e);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$d = [
-  [
-    "path",
-    {
-      d: "M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z",
-      key: "c3ymky"
-    }
-  ]
-];
-const Heart = createLucideIcon("heart", __iconNode$d);
-/**
- * @license lucide-react v0.511.0 - ISC
- *
- * This source code is licensed under the ISC license.
- * See the LICENSE file in the root directory of this source tree.
- */
-const __iconNode$c = [
   ["path", { d: "M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8", key: "5wwlr5" }],
   [
     "path",
@@ -18633,7 +18675,25 @@ const __iconNode$c = [
     }
   ]
 ];
-const House = createLucideIcon("house", __iconNode$c);
+const House = createLucideIcon("house", __iconNode$d);
+/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$c = [
+  [
+    "path",
+    {
+      d: "M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5",
+      key: "1gvzjb"
+    }
+  ],
+  ["path", { d: "M9 18h6", key: "x1upvd" }],
+  ["path", { d: "M10 22h4", key: "ceow96" }]
+];
+const Lightbulb = createLucideIcon("lightbulb", __iconNode$c);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18644,13 +18704,13 @@ const __iconNode$b = [
   [
     "path",
     {
-      d: "M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z",
-      key: "1s6t7t"
+      d: "M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0",
+      key: "1r0f0z"
     }
   ],
-  ["circle", { cx: "16.5", cy: "7.5", r: ".5", fill: "currentColor", key: "w0ekpg" }]
+  ["circle", { cx: "12", cy: "10", r: "3", key: "ilqhr7" }]
 ];
-const KeyRound = createLucideIcon("key-round", __iconNode$b);
+const MapPin = createLucideIcon("map-pin", __iconNode$b);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18658,16 +18718,11 @@ const KeyRound = createLucideIcon("key-round", __iconNode$b);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$a = [
-  [
-    "path",
-    {
-      d: "M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0",
-      key: "1r0f0z"
-    }
-  ],
-  ["circle", { cx: "12", cy: "10", r: "3", key: "ilqhr7" }]
+  ["path", { d: "M4 12h16", key: "1lakjw" }],
+  ["path", { d: "M4 18h16", key: "19g7jn" }],
+  ["path", { d: "M4 6h16", key: "1o0s65" }]
 ];
-const MapPin = createLucideIcon("map-pin", __iconNode$a);
+const Menu = createLucideIcon("menu", __iconNode$a);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18675,11 +18730,9 @@ const MapPin = createLucideIcon("map-pin", __iconNode$a);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$9 = [
-  ["path", { d: "M4 12h16", key: "1lakjw" }],
-  ["path", { d: "M4 18h16", key: "19g7jn" }],
-  ["path", { d: "M4 6h16", key: "1o0s65" }]
+  ["path", { d: "M7.9 20A9 9 0 1 0 4 16.1L2 22Z", key: "vv11sd" }]
 ];
-const Menu = createLucideIcon("menu", __iconNode$9);
+const MessageCircle = createLucideIcon("message-circle", __iconNode$9);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18687,9 +18740,15 @@ const Menu = createLucideIcon("menu", __iconNode$9);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$8 = [
-  ["path", { d: "M7.9 20A9 9 0 1 0 4 16.1L2 22Z", key: "vv11sd" }]
+  [
+    "path",
+    {
+      d: "M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384",
+      key: "9njp5v"
+    }
+  ]
 ];
-const MessageCircle = createLucideIcon("message-circle", __iconNode$8);
+const Phone = createLucideIcon("phone", __iconNode$8);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18700,12 +18759,16 @@ const __iconNode$7 = [
   [
     "path",
     {
-      d: "M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384",
-      key: "9njp5v"
+      d: "M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z",
+      key: "icamh8"
     }
-  ]
+  ],
+  ["path", { d: "m14.5 12.5 2-2", key: "inckbg" }],
+  ["path", { d: "m11.5 9.5 2-2", key: "fmmyf7" }],
+  ["path", { d: "m8.5 6.5 2-2", key: "vc6u1g" }],
+  ["path", { d: "m17.5 15.5 2-2", key: "wo5hmg" }]
 ];
-const Phone = createLucideIcon("phone", __iconNode$7);
+const Ruler = createLucideIcon("ruler", __iconNode$7);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18713,10 +18776,16 @@ const Phone = createLucideIcon("phone", __iconNode$7);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$6 = [
-  ["path", { d: "m21 21-4.34-4.34", key: "14j7rj" }],
-  ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }]
+  [
+    "path",
+    {
+      d: "M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z",
+      key: "1ffxy3"
+    }
+  ],
+  ["path", { d: "m21.854 2.147-10.94 10.939", key: "12cjpa" }]
 ];
-const Search = createLucideIcon("search", __iconNode$6);
+const Send = createLucideIcon("send", __iconNode$6);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18741,15 +18810,15 @@ const ShieldCheck = createLucideIcon("shield-check", __iconNode$5);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$4 = [
-  ["rect", { width: "16", height: "16", x: "4", y: "3", rx: "2", key: "1wxw4b" }],
-  ["path", { d: "M4 11h16", key: "mpoxn0" }],
-  ["path", { d: "M12 3v8", key: "1h2ygw" }],
-  ["path", { d: "m8 19-2 3", key: "13i0xs" }],
-  ["path", { d: "m18 22-2-3", key: "1p0ohu" }],
-  ["path", { d: "M8 15h.01", key: "a7atzg" }],
-  ["path", { d: "M16 15h.01", key: "rnfrdf" }]
+  [
+    "path",
+    {
+      d: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",
+      key: "oel41y"
+    }
+  ]
 ];
-const TramFront = createLucideIcon("tram-front", __iconNode$4);
+const Shield = createLucideIcon("shield", __iconNode$4);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18757,10 +18826,15 @@ const TramFront = createLucideIcon("tram-front", __iconNode$4);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$3 = [
-  ["path", { d: "M16 7h6v6", key: "box55l" }],
-  ["path", { d: "m22 7-8.5 8.5-5-5L2 17", key: "1t1m79" }]
+  [
+    "path",
+    {
+      d: "M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z",
+      key: "r04s7s"
+    }
+  ]
 ];
-const TrendingUp = createLucideIcon("trending-up", __iconNode$3);
+const Star = createLucideIcon("star", __iconNode$3);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18768,14 +18842,10 @@ const TrendingUp = createLucideIcon("trending-up", __iconNode$3);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$2 = [
-  ["path", { d: "M6 9H4.5a2.5 2.5 0 0 1 0-5H6", key: "17hqa7" }],
-  ["path", { d: "M18 9h1.5a2.5 2.5 0 0 0 0-5H18", key: "lmptdp" }],
-  ["path", { d: "M4 22h16", key: "57wxv0" }],
-  ["path", { d: "M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22", key: "1nw9bq" }],
-  ["path", { d: "M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22", key: "1np0yb" }],
-  ["path", { d: "M18 2H6v7a6 6 0 0 0 12 0V2Z", key: "u46fv3" }]
+  ["path", { d: "M16 7h6v6", key: "box55l" }],
+  ["path", { d: "m22 7-8.5 8.5-5-5L2 17", key: "1t1m79" }]
 ];
-const Trophy = createLucideIcon("trophy", __iconNode$2);
+const TrendingUp = createLucideIcon("trending-up", __iconNode$2);
 /**
  * @license lucide-react v0.511.0 - ISC
  *
@@ -18801,14 +18871,21 @@ const __iconNode = [
 ];
 const X = createLucideIcon("x", __iconNode);
 const navLinks = [
-  { label: "Home", href: "#home" },
+  { label: "Home", href: "#hero" },
   { label: "Properties", href: "#properties" },
-  { label: "Locations", href: "#locations" },
-  { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Construction", href: "#construction" },
+  { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" }
 ];
-function Navbar({ scrolled }) {
+function Navbar() {
+  const [scrolled, setScrolled] = reactExports.useState(false);
   const [menuOpen, setMenuOpen] = reactExports.useState(false);
+  reactExports.useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 60);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
   reactExports.useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth >= 768) setMenuOpen(false);
@@ -18824,7 +18901,7 @@ function Navbar({ scrolled }) {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(
     "header",
     {
-      className: `fixed top-0 left-0 right-0 z-40 transition-smooth ${scrolled ? "bg-card border-b border-border shadow-luxury" : "bg-transparent"}`,
+      className: `fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "backdrop-blur-xl bg-black/85 border-b border-[#C9A84C]/10" : "bg-transparent"}`,
       "data-ocid": "navbar",
       children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center justify-between h-16 md:h-20", children: [
@@ -18832,13 +18909,13 @@ function Navbar({ scrolled }) {
             "button",
             {
               type: "button",
-              className: "flex flex-col leading-tight text-left",
-              onClick: () => handleNavClick("#home"),
+              className: "flex items-baseline gap-1 text-left",
+              onClick: () => handleNavClick("#hero"),
               "data-ocid": "navbar_logo",
-              "aria-label": "Royal Siyaram Estate – Home",
+              "aria-label": "Yeole Properties – Home",
               children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-lg md:text-xl text-foreground tracking-tight", children: "Royal Siyaram" }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-accent uppercase tracking-[0.2em]", children: "Estate" })
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-lg md:text-xl text-[#C9A84C] font-bold tracking-tight", children: "YEOLE" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs md:text-sm text-white uppercase tracking-[0.15em]", children: "PROPERTIES" })
               ]
             }
           ),
@@ -18853,20 +18930,20 @@ function Navbar({ scrolled }) {
                   {
                     type: "button",
                     onClick: () => handleNavClick(link.href),
-                    className: "font-body text-sm text-muted-foreground hover:text-foreground transition-smooth",
+                    className: "font-body text-sm text-white/70 hover:text-[#C9A84C] transition-colors duration-200",
                     "data-ocid": `nav_link_${link.label.toLowerCase()}`,
                     children: link.label
                   },
                   link.href
                 )),
                 /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "a",
+                  "button",
                   {
-                    href: "tel:9818077956",
-                    className: "font-body text-sm font-medium px-4 py-2 rounded border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-smooth",
+                    type: "button",
+                    onClick: () => handleNavClick("#contact"),
+                    className: "font-body text-sm font-semibold px-5 py-2 bg-[#C9A84C] text-black rounded hover:bg-[#D4AF37] transition-colors duration-200",
                     "data-ocid": "navbar_cta_button",
-                    "aria-label": "Call 9818077956",
-                    children: "Call: 9818077956"
+                    children: "Book Site Visit"
                   }
                 )
               ]
@@ -18876,7 +18953,7 @@ function Navbar({ scrolled }) {
             "button",
             {
               type: "button",
-              className: "md:hidden p-2 text-foreground rounded transition-smooth hover:bg-muted",
+              className: "md:hidden p-2 text-white rounded transition-colors duration-200 hover:bg-white/10",
               onClick: () => setMenuOpen(!menuOpen),
               "aria-label": menuOpen ? "Close menu" : "Open menu",
               "aria-expanded": menuOpen,
@@ -18885,23 +18962,35 @@ function Navbar({ scrolled }) {
             }
           )
         ] }),
-        menuOpen && /* @__PURE__ */ jsxRuntimeExports.jsx(
+        menuOpen && /* @__PURE__ */ jsxRuntimeExports.jsxs(
           "nav",
           {
-            className: "md:hidden border-t border-border bg-card pb-4 animate-fade-in",
+            className: "md:hidden border-t border-[#C9A84C]/10 bg-black/95 backdrop-blur-xl pb-4 animate-fade-in",
             "aria-label": "Mobile navigation",
             "data-ocid": "mobile_menu",
-            children: navLinks.map((link) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-              "button",
-              {
-                type: "button",
-                onClick: () => handleNavClick(link.href),
-                className: "block w-full text-left px-4 py-3 font-body text-sm text-muted-foreground hover:text-foreground hover:bg-muted transition-smooth",
-                "data-ocid": `mobile_nav_link_${link.label.toLowerCase()}`,
-                children: link.label
-              },
-              link.href
-            ))
+            children: [
+              navLinks.map((link) => /* @__PURE__ */ jsxRuntimeExports.jsx(
+                "button",
+                {
+                  type: "button",
+                  onClick: () => handleNavClick(link.href),
+                  className: "block w-full text-left px-4 py-3 font-body text-sm text-white/70 hover:text-[#C9A84C] hover:bg-white/5 transition-colors duration-200",
+                  "data-ocid": `mobile_nav_link_${link.label.toLowerCase()}`,
+                  children: link.label
+                },
+                link.href
+              )),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "px-4 pt-2", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+                "button",
+                {
+                  type: "button",
+                  onClick: () => handleNavClick("#contact"),
+                  className: "w-full font-body text-sm font-semibold px-5 py-2.5 bg-[#C9A84C] text-black rounded hover:bg-[#D4AF37] transition-colors duration-200",
+                  "data-ocid": "mobile_nav_cta_button",
+                  children: "Book Site Visit"
+                }
+              ) })
+            ]
           }
         )
       ] })
@@ -18912,76 +19001,41 @@ function StickyMobileBar() {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(
     "div",
     {
-      className: "fixed bottom-0 left-0 right-0 z-50 flex md:hidden border-t border-border bg-card shadow-luxury",
+      className: "fixed bottom-0 left-0 right-0 z-50 flex md:hidden bg-[#0A0A0A] border-t border-[#C9A84C]/20",
       "data-ocid": "sticky_mobile_bar",
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs(
           "a",
           {
-            href: "https://wa.me/919818077956",
-            target: "_blank",
-            rel: "noopener noreferrer",
-            className: "flex flex-1 items-center justify-center gap-2 py-4 text-sm font-body font-medium bg-whatsapp text-white transition-smooth active:opacity-90",
-            "data-ocid": "whatsapp_button",
-            "aria-label": "Chat on WhatsApp",
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx(MessageCircle, { className: "w-5 h-5" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "WhatsApp" })
-            ]
-          }
-        ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-px bg-border" }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          "a",
-          {
-            href: "tel:9818077956",
-            className: "flex flex-1 items-center justify-center gap-2 py-4 text-sm font-body font-medium bg-primary text-primary-foreground transition-smooth active:opacity-90",
-            "data-ocid": "call_button",
+            href: "tel:+91XXXXXXXXXX",
+            className: "flex flex-1 items-center justify-center gap-2 py-4 text-sm font-bold bg-[#C9A84C] text-black transition-colors duration-200 active:opacity-90",
+            "data-ocid": "sticky_mobile.call_button",
             "aria-label": "Call now",
             children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-5 h-5" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Call Now" })
             ]
           }
+        ),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-px bg-[#C9A84C]/20" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs(
+          "a",
+          {
+            href: "https://wa.me/91XXXXXXXXXX",
+            target: "_blank",
+            rel: "noopener noreferrer",
+            className: "flex flex-1 items-center justify-center gap-2 py-4 text-sm font-bold bg-[#10B981] text-white transition-colors duration-200 active:opacity-90",
+            "data-ocid": "sticky_mobile.whatsapp_button",
+            "aria-label": "Chat on WhatsApp",
+            children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx(MessageCircle, { className: "w-5 h-5" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "WhatsApp" })
+            ]
+          }
         )
       ]
     }
   );
-}
-function Layout({ children }) {
-  const [scrolled, setScrolled] = reactExports.useState(false);
-  reactExports.useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 60);
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "min-h-screen bg-background text-foreground dark", children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx(Navbar, { scrolled }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("main", { id: "main-content", className: "pb-16 md:pb-0", children }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("footer", { className: "bg-card border-t border-border py-8", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4", children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col items-center md:items-start", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-base text-foreground", children: "Royal Siyaram Estate" }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-muted-foreground mt-0.5", children: "E-125, Amar Colony, Lajpat Nagar, New Delhi · +91 98180 77956" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "font-body text-xs text-muted-foreground text-center md:text-right", children: [
-        "© ",
-        (/* @__PURE__ */ new Date()).getFullYear(),
-        ". Built with love using",
-        " ",
-        /* @__PURE__ */ jsxRuntimeExports.jsx(
-          "a",
-          {
-            href: `https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(typeof window !== "undefined" ? window.location.hostname : "")}`,
-            target: "_blank",
-            rel: "noopener noreferrer",
-            className: "text-accent hover:underline transition-smooth",
-            children: "caffeine.ai"
-          }
-        )
-      ] })
-    ] }) }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(StickyMobileBar, {})
-  ] });
 }
 const LayoutGroupContext = reactExports.createContext({});
 function useConstant(init) {
@@ -25176,12 +25230,12 @@ function getInitializedFeatureDefinitions() {
   initFeatureDefinitions();
   return getFeatureDefinitions();
 }
-function loadFeatures(features) {
+function loadFeatures(features2) {
   const featureDefinitions2 = getInitializedFeatureDefinitions();
-  for (const key in features) {
+  for (const key in features2) {
     featureDefinitions2[key] = {
       ...featureDefinitions2[key],
-      ...features[key]
+      ...features2[key]
     };
   }
   setFeatureDefinitions(featureDefinitions2);
@@ -27490,40 +27544,282 @@ function useInView(ref, { root: root2, margin, amount, once = false, initial = f
   }, [root2, ref, margin, once, amount]);
   return isInView;
 }
-const trustIndicators = [
+const highlights = [
+  { icon: Building2, label: "Builder + Consultant", value: "Dual Expertise" },
+  { icon: MapPin, label: "Local Market", value: "Nashik Specialists" },
+  { icon: Users, label: "Families Served", value: "500+ Happy Clients" },
+  { icon: Award, label: "Google Rating", value: "5.0 Stars" }
+];
+function AboutSection() {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "section",
+    {
+      id: "about",
+      className: "py-24 md:py-32 bg-[#0A0A0A] relative overflow-hidden",
+      "data-ocid": "about_section",
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute top-1/2 left-0 w-96 h-96 bg-[#C9A84C]/5 rounded-full blur-3xl -translate-y-1/2 pointer-events-none" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 lg:grid-cols-2 gap-16 items-center", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            motion.div,
+            {
+              initial: { opacity: 0, x: -50 },
+              whileInView: { opacity: 1, x: 0 },
+              viewport: { once: true, margin: "-100px" },
+              transition: { duration: 0.75, ease: "easeOut" },
+              className: "relative",
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative rounded-2xl overflow-hidden", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    "img",
+                    {
+                      src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+                      alt: "Yeole Properties Office",
+                      className: "w-full h-[400px] md:h-[500px] object-cover",
+                      loading: "lazy"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/60 to-transparent" })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                  motion.div,
+                  {
+                    initial: { opacity: 0, y: 20 },
+                    whileInView: { opacity: 1, y: 0 },
+                    viewport: { once: true },
+                    transition: { duration: 0.5, delay: 0.3 },
+                    className: "absolute -bottom-6 -right-6 md:bottom-8 md:-right-8 bg-white/10 backdrop-blur-xl border border-[#C9A84C]/20 rounded-xl p-5 shadow-gold",
+                    children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-display text-3xl text-[#C9A84C] mb-1", children: "2017" }),
+                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-xs text-white/70", children: "Established in Nashik" })
+                    ]
+                  }
+                )
+              ]
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            motion.div,
+            {
+              initial: { opacity: 0, x: 50 },
+              whileInView: { opacity: 1, x: 0 },
+              viewport: { once: true, margin: "-100px" },
+              transition: { duration: 0.75, ease: "easeOut" },
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-[#C9A84C] mb-3", children: "About Yeole Properties" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "font-display text-4xl md:text-5xl text-[#F8F6F1] mb-6 leading-tight", children: [
+                  "Building Trust,",
+                  " ",
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[#C9A84C]", children: "Delivering Homes" })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "space-y-4 mb-8", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-white/60 leading-relaxed", children: "Yeole Properties is not just another real estate consultancy. We are builders who understand construction, and consultants who understand people. Founded in 2017 in Nashik, Maharashtra, we have grown from a small local firm to one of the city's most trusted property partners." }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-white/60 leading-relaxed", children: "Our unique builder + consultant model means every property we recommend has been evaluated through the lens of construction quality, long-term value, and genuine market potential. We don't just sell properties — we help families and investors make decisions they can stand behind for decades." }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-white/60 leading-relaxed", children: "With a 5.0 Google rating, 500+ happy families, and a portfolio spanning residential, commercial, and investment properties across Nashik's prime locations, Yeole Properties represents the new standard in real estate excellence." })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-2 gap-4", children: highlights.map((item, i) => {
+                  const Icon2 = item.icon;
+                  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    motion.div,
+                    {
+                      initial: { opacity: 0, y: 10 },
+                      whileInView: { opacity: 1, y: 0 },
+                      viewport: { once: true },
+                      transition: { duration: 0.35, delay: 0.4 + i * 0.1 },
+                      className: "flex items-center gap-3 p-3 bg-white/5 border border-[#C9A84C]/10 rounded-lg",
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-4 h-4 text-[#C9A84C] flex-shrink-0" }),
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-xs text-white/50", children: item.label }),
+                          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-[#F8F6F1]", children: item.value })
+                        ] })
+                      ]
+                    },
+                    item.label
+                  );
+                }) })
+              ]
+            }
+          )
+        ] }) })
+      ]
+    }
+  );
+}
+const advantages = [
   {
-    icon: Clock,
-    label: "Response within 30 minutes"
+    icon: Building2,
+    title: "Construction Understanding",
+    description: "As builders, we evaluate structural integrity, material quality, and construction standards that ordinary brokers overlook."
   },
   {
-    icon: ShieldCheck,
-    label: "RERA Registered Consultant"
+    icon: Eye,
+    title: "Project Quality Insights",
+    description: "We identify construction flaws, potential issues, and quality benchmarks before you invest. No surprises after purchase."
   },
   {
-    icon: Heart,
-    label: "500+ Families Served"
+    icon: TrendingUp,
+    title: "Better Investment Guidance",
+    description: "Our builder perspective helps us spot undervalued properties with high appreciation potential in Nashik's growth corridors."
+  },
+  {
+    icon: FileCheck,
+    title: "Transparent Processes",
+    description: "Clear documentation, no hidden costs, and complete legal verification. We handle the complexity so you don't have to worry."
+  },
+  {
+    icon: Lightbulb,
+    title: "Builder-Level Expertise",
+    description: "From floor plans to finishing materials, we provide insights only a builder can offer. Make informed decisions with confidence."
+  },
+  {
+    icon: Shield,
+    title: "Long-Term Value",
+    description: "We understand what makes a property hold and grow in value. Our recommendations factor in construction longevity and market trends."
   }
 ];
-const popularTags = [
-  "Lajpat Nagar",
-  "Greater Kailash",
-  "Defence Colony",
-  "East of Kailash",
-  "Kailash Colony",
-  "Builder Floor",
-  "Commercial Shop",
-  "Office Space",
-  "3 BHK",
-  "4 BHK",
-  "Ready to Move",
-  "Premium Properties"
-];
+function BuilderAdvantageSection() {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "section",
+    {
+      id: "construction",
+      className: "py-24 md:py-32 bg-[#0A0A0A] relative overflow-hidden",
+      "data-ocid": "builder_advantage_section",
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#C9A84C]/5 to-transparent pointer-events-none" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 lg:grid-cols-2 gap-16 items-center", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            motion.div,
+            {
+              initial: { opacity: 0, x: -40 },
+              whileInView: { opacity: 1, x: 0 },
+              viewport: { once: true, margin: "-100px" },
+              transition: { duration: 0.7, ease: "easeOut" },
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-[#C9A84C] mb-3", children: "Builder + Consultant" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "font-display text-4xl md:text-5xl text-[#F8F6F1] mb-6 leading-tight", children: [
+                  "Builder Expertise That Creates",
+                  " ",
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[#C9A84C]", children: "Better Property Decisions" })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-white/60 mb-8 leading-relaxed", children: "Unlike ordinary brokers, we bring real construction expertise to every property recommendation. This dual identity — builder and consultant — gives you an unfair advantage in Nashik's real estate market." }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-wrap gap-3", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs px-4 py-2 rounded-full bg-[#C9A84C]/10 border border-[#C9A84C]/20 text-[#C9A84C]", children: "✓ Construction Quality Assessment" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs px-4 py-2 rounded-full bg-[#C9A84C]/10 border border-[#C9A84C]/20 text-[#C9A84C]", children: "✓ Material & Finish Evaluation" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs px-4 py-2 rounded-full bg-[#C9A84C]/10 border border-[#C9A84C]/20 text-[#C9A84C]", children: "✓ Structural Integrity Review" })
+                ] })
+              ]
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 sm:grid-cols-2 gap-4", children: advantages.map((adv, i) => {
+            const Icon2 = adv.icon;
+            const isLeft = i % 2 === 0;
+            return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+              motion.div,
+              {
+                initial: { opacity: 0, x: isLeft ? -24 : 24 },
+                whileInView: { opacity: 1, x: 0 },
+                viewport: { once: true, margin: "-80px" },
+                transition: {
+                  duration: 0.5,
+                  delay: i * 0.08,
+                  ease: "easeOut"
+                },
+                whileHover: { y: -4, transition: { duration: 0.3 } },
+                className: "p-5 bg-white/5 backdrop-blur-sm border border-[#C9A84C]/10 rounded-lg hover:border-[#C9A84C]/30 transition-all duration-300 group",
+                children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-10 h-10 rounded-lg bg-[#C9A84C]/10 border border-[#C9A84C]/20 flex items-center justify-center mb-3 group-hover:bg-[#C9A84C]/20 transition-colors", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-[18px] h-[18px] text-[#C9A84C]" }) }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-body text-sm font-semibold text-[#F8F6F1] mb-2", children: adv.title }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs text-white/50 leading-relaxed", children: adv.description })
+                ]
+              },
+              adv.title
+            );
+          }) })
+        ] }) })
+      ]
+    }
+  );
+}
 function ContactSection() {
+  const [formData, setFormData] = reactExports.useState({
+    fullName: "",
+    phone: "",
+    interest: "",
+    budget: "",
+    message: ""
+  });
+  const [submitted, setSubmitted] = reactExports.useState(false);
+  const [errors, setErrors] = reactExports.useState({});
+  const validate = () => {
+    const newErrors = {};
+    if (!formData.fullName.trim()) newErrors.fullName = "Full name is required";
+    if (!formData.phone.trim()) newErrors.phone = "Phone number is required";
+    if (!formData.interest)
+      newErrors.interest = "Please select property interest";
+    if (!formData.budget) newErrors.budget = "Please select budget range";
+    setErrors(newErrors);
+    return Object.keys(newErrors).length === 0;
+  };
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (!validate()) return;
+    setSubmitted(true);
+    setTimeout(() => {
+      setSubmitted(false);
+      setFormData({
+        fullName: "",
+        phone: "",
+        interest: "",
+        budget: "",
+        message: ""
+      });
+      setErrors({});
+    }, 4e3);
+  };
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
+    if (errors[name]) {
+      setErrors((prev) => {
+        const next = { ...prev };
+        delete next[name];
+        return next;
+      });
+    }
+  };
+  const contactInfo = [
+    {
+      icon: Phone,
+      label: "Phone",
+      value: "+91 XXXXXXXXXX",
+      href: "tel:+91XXXXXXXXXX"
+    },
+    {
+      icon: MessageCircle,
+      label: "WhatsApp",
+      value: "Available 24/7",
+      href: "https://wa.me/91XXXXXXXXXX",
+      isExternal: true
+    },
+    {
+      icon: MapPin,
+      label: "Location",
+      value: "Nashik, Maharashtra",
+      href: "#"
+    },
+    {
+      icon: Clock,
+      label: "Hours",
+      value: "24/7 Available",
+      href: "#"
+    }
+  ];
   return /* @__PURE__ */ jsxRuntimeExports.jsx(
     "section",
     {
       id: "contact",
-      className: "py-24 md:py-32 bg-background",
+      className: "py-24 md:py-32 bg-[#0A0A0A]",
       "data-ocid": "contact_section",
       children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs(
@@ -27533,43 +27829,14 @@ function ContactSection() {
             whileInView: { opacity: 1, y: 0 },
             viewport: { once: true },
             transition: { duration: 0.45 },
-            className: "mb-10",
+            className: "mb-12 text-center",
             children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-3", children: "Get in Touch" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-foreground mb-4 leading-tight", children: "Contact Us" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-muted-foreground max-w-xl", children: "Reach us any time of the day. We're always available to answer your property queries." })
+              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-white mb-4 leading-tight", children: "Begin Your Premium Property Journey" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-gray-400 text-base max-w-xl mx-auto font-body", children: "Connect with our property experts and discover the finest real estate opportunities in Nashik." })
             ]
           }
         ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 12 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true, margin: "-80px" },
-            transition: { duration: 0.45, delay: 0.05 },
-            className: "grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12",
-            children: trustIndicators.map((item, i) => {
-              const Icon2 = item.icon;
-              return /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                motion.div,
-                {
-                  initial: { opacity: 0, y: 10 },
-                  whileInView: { opacity: 1, y: 0 },
-                  viewport: { once: true },
-                  transition: { duration: 0.35, delay: i * 0.1 },
-                  className: "flex items-center gap-3 p-4 bg-card border border-border rounded-lg hover:border-primary/40 transition-smooth",
-                  children: [
-                    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-9 h-9 rounded bg-primary/10 border border-primary/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-4 h-4 text-accent" }) }),
-                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-sm text-foreground", children: item.label })
-                  ]
-                },
-                item.label
-              );
-            })
-          }
-        ),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsxs(
             motion.div,
             {
@@ -27579,411 +27846,401 @@ function ContactSection() {
               transition: { duration: 0.45 },
               className: "space-y-4",
               children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  motion.div,
-                  {
-                    whileHover: { y: -2 },
-                    className: "flex gap-4 p-6 bg-card border border-border rounded-lg hover:border-primary/40 transition-smooth",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-10 h-10 rounded bg-primary/10 border border-primary/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(MapPin, { className: "w-4 h-4 text-accent" }) }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-foreground mb-1", children: "Office Address" }),
-                        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "font-body text-sm text-muted-foreground leading-relaxed", children: [
-                          "E-125, Amar Colony,",
-                          /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
-                          "Lajpat Nagar, New Delhi – 110024"
+                contactInfo.map((item, i) => {
+                  const Icon2 = item.icon;
+                  const linkProps = item.isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {};
+                  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    "a",
+                    {
+                      href: item.href,
+                      ...linkProps,
+                      className: "flex items-center gap-4 p-5 bg-white/5 border border-white/10 rounded-xl hover:border-[#C9A84C]/40 transition-all duration-300 group",
+                      "data-ocid": `contact.info.${i + 1}`,
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-12 h-12 rounded-xl bg-[#C9A84C]/10 border border-[#C9A84C]/20 flex items-center justify-center group-hover:bg-[#C9A84C]/20 transition-colors", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-5 h-5 text-[#C9A84C]" }) }),
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xs text-gray-500 uppercase tracking-wider mb-0.5", children: item.label }),
+                          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-white font-medium", children: item.value })
                         ] })
-                      ] })
-                    ]
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  motion.div,
-                  {
-                    whileHover: { y: -2 },
-                    className: "flex gap-4 p-6 bg-card border border-border rounded-lg hover:border-primary/40 transition-smooth",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-10 h-10 rounded bg-primary/10 border border-primary/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4 text-accent" }) }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-foreground mb-1", children: "Phone / WhatsApp" }),
-                        /* @__PURE__ */ jsxRuntimeExports.jsx(
-                          "a",
-                          {
-                            href: "tel:9818077956",
-                            className: "font-display text-lg text-accent hover:opacity-80 transition-smooth block",
-                            "data-ocid": "contact_phone_link",
-                            children: "+91 98180 77956"
-                          }
-                        ),
-                        /* @__PURE__ */ jsxRuntimeExports.jsx(
-                          "a",
-                          {
-                            href: "https://wa.me/919818077956",
-                            target: "_blank",
-                            rel: "noopener noreferrer",
-                            className: "font-body text-xs text-muted-foreground hover:text-accent transition-smooth mt-0.5 block",
-                            "data-ocid": "contact_whatsapp_link",
-                            children: "Click to WhatsApp →"
-                          }
-                        )
-                      ] })
-                    ]
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  motion.div,
-                  {
-                    whileHover: { y: -2 },
-                    className: "flex gap-4 p-6 bg-card border border-border rounded-lg hover:border-primary/40 transition-smooth",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-10 h-10 rounded bg-primary/10 border border-primary/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Clock, { className: "w-4 h-4 text-accent" }) }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-foreground mb-1", children: "Availability" }),
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm text-muted-foreground", children: "Open 24 Hours · 7 Days a Week" }),
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-xs text-accent mt-1", children: "Always available for urgent property queries" })
-                      ] })
-                    ]
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-3 flex-col sm:flex-row", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                    "a",
-                    {
-                      href: "tel:9818077956",
-                      className: "flex items-center justify-center gap-2 flex-1 px-5 py-3 bg-primary text-primary-foreground font-body text-sm font-medium rounded hover:opacity-90 transition-smooth",
-                      "data-ocid": "contact_call_button",
-                      children: [
-                        /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4" }),
-                        "Call Now"
                       ]
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                    "a",
-                    {
-                      href: "https://wa.me/919818077956",
-                      target: "_blank",
-                      rel: "noopener noreferrer",
-                      className: "flex items-center justify-center gap-2 flex-1 px-5 py-3 bg-[#25D366] text-white font-body text-sm font-medium rounded hover:opacity-90 transition-smooth",
-                      "data-ocid": "contact_whatsapp_button",
-                      children: [
-                        /* @__PURE__ */ jsxRuntimeExports.jsx(MessageCircle, { className: "w-4 h-4" }),
-                        "WhatsApp"
-                      ]
-                    }
-                  )
-                ] })
+                    },
+                    item.label || `contact-${i}`
+                  );
+                }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                  "a",
+                  {
+                    href: "https://wa.me/91XXXXXXXXXX",
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    className: "flex items-center justify-center gap-2 w-full bg-[#10B981] text-white font-bold py-4 rounded-xl hover:bg-[#10B981]/90 transition-colors duration-300 mt-6",
+                    "data-ocid": "contact.whatsapp_cta",
+                    children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(MessageCircle, { className: "w-5 h-5" }),
+                      "Talk to us now on WhatsApp"
+                    ]
+                  }
+                )
               ]
             }
           ),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
             motion.div,
             {
               initial: { opacity: 0, x: 16 },
               whileInView: { opacity: 1, x: 0 },
               viewport: { once: true },
               transition: { duration: 0.45, delay: 0.1 },
-              className: "space-y-6",
-              children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "bg-card border border-border rounded-xl overflow-hidden shadow-subtle h-72 lg:h-80", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+              children: submitted ? /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                motion.div,
+                {
+                  initial: { opacity: 0, scale: 0.95 },
+                  animate: { opacity: 1, scale: 1 },
+                  className: "bg-white/5 border border-[#10B981]/30 rounded-2xl p-8 text-center",
+                  "data-ocid": "contact.success_state",
+                  children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-16 h-16 bg-[#10B981]/10 rounded-full flex items-center justify-center mx-auto mb-4", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Send, { className: "w-8 h-8 text-[#10B981]" }) }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-display text-2xl text-white mb-2", children: "Thank You!" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-gray-400", children: "We'll contact you within 24 hours." })
+                  ]
+                }
+              ) : /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                "form",
+                {
+                  onSubmit: handleSubmit,
+                  className: "bg-white/5 border border-white/10 rounded-2xl p-8 space-y-5",
+                  "data-ocid": "contact.form",
+                  children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "label",
+                        {
+                          htmlFor: "fullName",
+                          className: "block text-sm text-gray-400 mb-1.5",
+                          children: "Full Name"
+                        }
+                      ),
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "input",
+                        {
+                          id: "fullName",
+                          type: "text",
+                          name: "fullName",
+                          value: formData.fullName,
+                          onChange: handleChange,
+                          placeholder: "Enter your full name",
+                          className: "w-full bg-white/10 border border-white/20 text-white placeholder-gray-500 rounded-lg px-4 py-3 focus:border-[#C9A84C] focus:outline-none transition-colors",
+                          "data-ocid": "contact.input.fullName"
+                        }
+                      ),
+                      errors.fullName && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-red-400 text-xs mt-1", children: errors.fullName })
+                    ] }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "label",
+                        {
+                          htmlFor: "phone",
+                          className: "block text-sm text-gray-400 mb-1.5",
+                          children: "Phone Number"
+                        }
+                      ),
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "input",
+                        {
+                          id: "phone",
+                          type: "tel",
+                          name: "phone",
+                          value: formData.phone,
+                          onChange: handleChange,
+                          placeholder: "Enter your phone number",
+                          className: "w-full bg-white/10 border border-white/20 text-white placeholder-gray-500 rounded-lg px-4 py-3 focus:border-[#C9A84C] focus:outline-none transition-colors",
+                          "data-ocid": "contact.input.phone"
+                        }
+                      ),
+                      errors.phone && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-red-400 text-xs mt-1", children: errors.phone })
+                    ] }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 sm:grid-cols-2 gap-4", children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx(
+                          "label",
+                          {
+                            htmlFor: "interest",
+                            className: "block text-sm text-gray-400 mb-1.5",
+                            children: "Property Interest"
+                          }
+                        ),
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                          "select",
+                          {
+                            id: "interest",
+                            name: "interest",
+                            value: formData.interest,
+                            onChange: handleChange,
+                            className: "w-full bg-white/10 border border-white/20 text-white rounded-lg px-4 py-3 focus:border-[#C9A84C] focus:outline-none transition-colors appearance-none",
+                            "data-ocid": "contact.select.interest",
+                            children: [
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "", className: "bg-[#1A1A1A]", children: "Select type" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "residential", className: "bg-[#1A1A1A]", children: "Residential" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "commercial", className: "bg-[#1A1A1A]", children: "Commercial" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "plot", className: "bg-[#1A1A1A]", children: "Plot" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "investment", className: "bg-[#1A1A1A]", children: "Investment" })
+                            ]
+                          }
+                        ),
+                        errors.interest && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-red-400 text-xs mt-1", children: errors.interest })
+                      ] }),
+                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx(
+                          "label",
+                          {
+                            htmlFor: "budget",
+                            className: "block text-sm text-gray-400 mb-1.5",
+                            children: "Budget Range"
+                          }
+                        ),
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                          "select",
+                          {
+                            id: "budget",
+                            name: "budget",
+                            value: formData.budget,
+                            onChange: handleChange,
+                            className: "w-full bg-white/10 border border-white/20 text-white rounded-lg px-4 py-3 focus:border-[#C9A84C] focus:outline-none transition-colors appearance-none",
+                            "data-ocid": "contact.select.budget",
+                            children: [
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "", className: "bg-[#1A1A1A]", children: "Select budget" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "under50l", className: "bg-[#1A1A1A]", children: "Under ₹50L" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "50l-1cr", className: "bg-[#1A1A1A]", children: "₹50L – ₹1Cr" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "1cr-2cr", className: "bg-[#1A1A1A]", children: "₹1Cr – ₹2Cr" }),
+                              /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "2cr+", className: "bg-[#1A1A1A]", children: "₹2Cr+" })
+                            ]
+                          }
+                        ),
+                        errors.budget && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-red-400 text-xs mt-1", children: errors.budget })
+                      ] })
+                    ] }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "label",
+                        {
+                          htmlFor: "message",
+                          className: "block text-sm text-gray-400 mb-1.5",
+                          children: "Message"
+                        }
+                      ),
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "textarea",
+                        {
+                          id: "message",
+                          name: "message",
+                          value: formData.message,
+                          onChange: handleChange,
+                          placeholder: "Tell us about your property requirements...",
+                          rows: 4,
+                          className: "w-full bg-white/10 border border-white/20 text-white placeholder-gray-500 rounded-lg px-4 py-3 focus:border-[#C9A84C] focus:outline-none transition-colors resize-none",
+                          "data-ocid": "contact.input.message"
+                        }
+                      )
+                    ] }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                      "button",
+                      {
+                        type: "submit",
+                        className: "w-full bg-[#C9A84C] text-black font-bold py-4 rounded-lg hover:bg-[#D4AF37] transition-colors duration-300 flex items-center justify-center gap-2",
+                        "data-ocid": "contact.submit_button",
+                        children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4" }),
+                          "Talk to Property Expert"
+                        ]
+                      }
+                    )
+                  ]
+                }
+              )
+            }
+          )
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs(
+          motion.div,
+          {
+            initial: { opacity: 0, y: 20 },
+            whileInView: { opacity: 1, y: 0 },
+            viewport: { once: true },
+            transition: { duration: 0.6, delay: 0.1 },
+            className: "mt-16",
+            "data-ocid": "contact.map_section",
+            children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "text-center mb-6", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("h3", { className: "font-display text-2xl md:text-3xl text-white mb-2", children: [
+                  "Find Us in ",
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[#C9A84C]", children: "Nashik" })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-gray-500 text-sm font-body", children: "Serving all major areas across Nashik, Maharashtra" })
+              ] }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative rounded-2xl overflow-hidden border-t-2 border-[#C9A84C]/40 shadow-[0_0_30px_rgba(201,168,76,0.08)]", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#C9A84C]/60 to-transparent" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
                   "iframe",
                   {
-                    title: "Royal Siyaram Estate – Lajpat Nagar Location",
-                    src: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.2!2d77.2416!3d28.5648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3785a9c8a91%3A0x7c4c234d07ff3d54!2sAmar%20Colony%2C%20Lajpat%20Nagar%2C%20New%20Delhi%2C%20Delhi%20110024!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
-                    className: "w-full h-full border-0 grayscale opacity-70",
+                    title: "Yeole Properties Location",
+                    src: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120817.06989523042!2d73.72544385!3d19.9975118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdde43b06be8e55%3A0x60ee05cde96c8b26!2sNashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+                    width: "100%",
+                    height: "400",
+                    style: { border: 0, display: "block" },
                     allowFullScreen: true,
                     loading: "lazy",
                     referrerPolicy: "no-referrer-when-downgrade"
-                  }
-                ) }),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3", children: "Popular Search Areas" }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex flex-wrap gap-2", children: popularTags.map((tag) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    "span",
-                    {
-                      className: "font-body text-xs px-3 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary/40 hover:text-foreground transition-smooth cursor-pointer",
-                      children: tag
-                    },
-                    tag
-                  )) })
-                ] })
-              ]
-            }
-          )
-        ] })
-      ] })
-    }
-  );
-}
-const benefitChips = [
-  "Free Property Valuation",
-  "No Brokerage on Select Properties",
-  "24/7 Expert Support"
-];
-function CtaSection() {
-  const ref = reactExports.useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"]
-  });
-  const bgY = useTransform(scrollYProgress, [0, 1], ["-10%", "10%"]);
-  const handleScroll = (href) => {
-    const el = document.querySelector(href);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
-    "section",
-    {
-      ref,
-      className: "relative py-24 md:py-32 overflow-hidden",
-      "data-ocid": "cta_section",
-      children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(motion.div, { className: "absolute inset-0 z-0", style: { y: bgY }, children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "img",
-            {
-              src: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80",
-              alt: "Luxury property exterior",
-              className: "w-full h-full object-cover scale-110",
-              loading: "lazy"
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-background/80" }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-b from-background/60 to-background/95" })
-        ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center", children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 16 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true, margin: "-100px" },
-            transition: { duration: 0.5 },
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                motion.div,
-                {
-                  initial: { opacity: 0, y: 8 },
-                  whileInView: { opacity: 1, y: 0 },
-                  viewport: { once: true },
-                  transition: { duration: 0.4, delay: 0.1 },
-                  className: "flex flex-wrap justify-center gap-2 mb-8",
-                  children: benefitChips.map((chip) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                    "span",
-                    {
-                      className: "font-body text-xs px-3 py-1.5 rounded-full bg-primary/10 border border-primary/25 text-accent",
-                      children: [
-                        "✓ ",
-                        chip
-                      ]
-                    },
-                    chip
-                  ))
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.3em] text-accent mb-5", children: "Ready to Move Forward?" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "font-display text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-tight", children: [
-                "Your ideal South Delhi",
-                /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("em", { className: "text-accent not-italic", children: "property awaits." })
-              ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base md:text-lg text-muted-foreground max-w-xl mx-auto mb-10", children: "Whether you're buying, selling, renting, or investing — our experts are ready to guide you to the best outcome." }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col sm:flex-row items-center justify-center gap-4", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  "a",
-                  {
-                    href: "tel:9818077956",
-                    className: "flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-body text-sm font-medium rounded hover:opacity-90 transition-smooth w-full sm:w-auto justify-center",
-                    "data-ocid": "cta_call_button",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4" }),
-                      "Call: 98180 77956"
-                    ]
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "a",
-                  {
-                    href: "https://wa.me/919818077956",
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    className: "px-8 py-4 border border-border text-foreground font-body text-sm rounded hover:border-primary hover:text-primary transition-smooth w-full sm:w-auto text-center",
-                    "data-ocid": "cta_whatsapp_button",
-                    children: "WhatsApp Consultation"
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "button",
-                  {
-                    type: "button",
-                    onClick: () => handleScroll("#contact"),
-                    className: "px-8 py-4 border border-border text-muted-foreground font-body text-sm rounded hover:border-border hover:text-foreground transition-smooth w-full sm:w-auto",
-                    "data-ocid": "cta_contact_button",
-                    children: "View Contact Details"
                   }
                 )
               ] })
             ]
           }
-        ) })
-      ]
+        )
+      ] })
     }
   );
 }
-const deals = [
-  {
-    id: "deal-001",
-    type: "Closed",
-    propertyDescription: "4 BHK Builder Floor sold",
-    location: "Greater Kailash – I",
-    valueRange: "₹ 4.2 – 4.5 Cr",
-    timestamp: "2 hours ago",
-    isCompleted: true,
-    imageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=100&q=70"
-  },
-  {
-    id: "deal-002",
-    type: "In Progress",
-    propertyDescription: "Commercial shop lease in progress",
-    location: "Lajpat Nagar – II",
-    valueRange: "₹ 85,000/mo",
-    timestamp: "5 hours ago",
-    isCompleted: false,
-    imageUrl: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=100&q=70"
-  },
-  {
-    id: "deal-003",
-    type: "Closed",
-    propertyDescription: "3 BHK apartment rental closed",
-    location: "Kailash Colony",
-    valueRange: "₹ 55,000/mo",
-    timestamp: "Yesterday",
-    isCompleted: true,
-    imageUrl: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=100&q=70"
-  },
-  {
-    id: "deal-004",
-    type: "Closed",
-    propertyDescription: "Office space leased to IT firm",
-    location: "Defence Colony",
-    valueRange: "₹ 1.4 – 1.6 Cr",
-    timestamp: "2 days ago",
-    isCompleted: true,
-    imageUrl: "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=100&q=70"
-  },
-  {
-    id: "deal-005",
-    type: "In Progress",
-    propertyDescription: "5 BHK luxury floor negotiation",
-    location: "Greater Kailash – II",
-    valueRange: "₹ 6.5 – 7 Cr",
-    timestamp: "3 days ago",
-    isCompleted: false,
-    imageUrl: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=100&q=70"
-  },
-  {
-    id: "deal-006",
-    type: "Closed",
-    propertyDescription: "Builder floor resale completed",
-    location: "East of Kailash",
-    valueRange: "₹ 3.6 Cr",
-    timestamp: "4 days ago",
-    isCompleted: true,
-    imageUrl: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=100&q=70"
-  }
+const quickLinks = [
+  { label: "Home", href: "#hero" },
+  { label: "Properties", href: "#properties" },
+  { label: "Projects", href: "#projects" },
+  { label: "Construction", href: "#construction" },
+  { label: "About", href: "#about" },
+  { label: "Contact", href: "#contact" }
 ];
-function DealsSection() {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx("section", { className: "py-24 md:py-32 bg-muted/30", "data-ocid": "deals_section", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsxs(
-      motion.div,
-      {
-        initial: { opacity: 0, y: 12 },
-        whileInView: { opacity: 1, y: 0 },
-        viewport: { once: true },
-        transition: { duration: 0.45 },
-        className: "mb-12 md:mb-16",
-        children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-3", children: "Live Activity" }),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-wrap items-baseline gap-3 mb-4", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-foreground leading-tight", children: "Recent Deals" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "inline-flex items-center gap-2 font-body text-sm text-foreground bg-card border border-border rounded-full px-3 py-1", children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-2 h-2 rounded-full bg-green-400 animate-pulse flex-shrink-0" }),
-              "6 Active Deals This Week"
-            ] })
-          ] }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-muted-foreground max-w-xl", children: "Our deal pipeline is active. Here's what's been closing — proof we're always working for our clients." })
-        ]
-      }
-    ),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 md:grid-cols-2 gap-4", children: deals.map((deal, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
-      motion.div,
-      {
-        initial: { opacity: 0, x: -12 },
-        whileInView: { opacity: 1, x: 0 },
-        viewport: { once: true, margin: "-80px" },
-        transition: { duration: 0.4, delay: i * 0.08 },
-        className: `flex items-start gap-4 p-5 bg-card border-l-2 border-r border-t border-b border-border rounded-lg ${deal.isCompleted ? "border-l-green-600" : "border-l-amber-500"}`,
-        "data-ocid": `deals.item.${i + 1}`,
-        children: [
-          deal.imageUrl && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-10 h-10 rounded-full overflow-hidden border border-border", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "img",
-            {
-              src: deal.imageUrl,
-              alt: deal.propertyDescription,
-              loading: "lazy",
-              className: "w-full h-full object-cover"
-            }
-          ) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 mt-0.5", children: deal.isCompleted ? /* @__PURE__ */ jsxRuntimeExports.jsx(CircleCheck, { className: "w-4 h-4 text-green-500" }) : /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "flex items-center gap-1", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx(Clock, { className: "w-4 h-4 text-amber-500" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" })
-          ] }) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex-1 min-w-0", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-2 mb-1 flex-wrap", children: [
+const serviceAreas = [
+  "Indira Nagar",
+  "Gangapur Road",
+  "Pathardi Phata",
+  "College Road",
+  "Mumbai Highway Zone"
+];
+function FooterSection() {
+  const handleNavClick = (href) => {
+    const el = document.querySelector(href);
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    "footer",
+    {
+      className: "bg-[#0A0A0A] border-t border-[#C9A84C]/10 pt-16 pb-8",
+      "data-ocid": "footer_section",
+      children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "lg:col-span-1", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-baseline gap-1 mb-4", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-xl text-[#C9A84C] font-bold", children: "YEOLE" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-sm text-white uppercase tracking-[0.15em]", children: "PROPERTIES" })
+            ] }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-sm text-white/50 leading-relaxed mb-4", children: "Premium real estate consultancy and builder in Nashik, Maharashtra. Trusted property partner since 2017." }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-3", children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx(
-                "span",
+                "a",
                 {
-                  className: `font-body text-xs px-2 py-0.5 rounded-full font-medium ${deal.isCompleted ? "bg-green-900/30 text-green-400 border border-green-700/40" : "bg-amber-900/20 text-amber-400 border border-amber-700/30"}`,
-                  children: deal.type
+                  href: "https://wa.me/91XXXXXXXXXX",
+                  target: "_blank",
+                  rel: "noopener noreferrer",
+                  className: "w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/20 flex items-center justify-center hover:bg-[#25D366]/20 transition-colors",
+                  "data-ocid": "footer_whatsapp_link",
+                  "aria-label": "WhatsApp",
+                  children: /* @__PURE__ */ jsxRuntimeExports.jsx(MessageCircle, { className: "w-4 h-4 text-[#25D366]" })
                 }
               ),
-              deal.isCompleted && /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "flex items-center gap-1 font-body text-xs text-accent border border-primary/25 rounded-full px-2 py-0.5", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx(BadgeCheck, { className: "w-3 h-3" }),
-                "Verified"
-              ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-muted-foreground", children: deal.timestamp })
-            ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-sm text-foreground font-medium mb-0.5", children: deal.propertyDescription }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs text-muted-foreground", children: deal.location })
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                "a",
+                {
+                  href: "tel:91XXXXXXXXXX",
+                  className: "w-9 h-9 rounded-full bg-[#C9A84C]/10 border border-[#C9A84C]/20 flex items-center justify-center hover:bg-[#C9A84C]/20 transition-colors",
+                  "data-ocid": "footer_phone_link",
+                  "aria-label": "Call",
+                  children: /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4 text-[#C9A84C]" })
+                }
+              )
+            ] })
           ] }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 text-right", children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-sm text-accent", children: deal.valueRange }) })
-        ]
-      },
-      deal.id
-    )) }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(
-      motion.div,
-      {
-        initial: { opacity: 0, y: 10 },
-        whileInView: { opacity: 1, y: 0 },
-        viewport: { once: true, margin: "-60px" },
-        transition: { duration: 0.4, delay: 0.3 },
-        className: "mt-8 flex justify-center",
-        children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "inline-flex items-center gap-3 font-body text-sm text-muted-foreground bg-card border border-border rounded-full px-5 py-2.5", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-2 h-2 rounded-full bg-accent" }),
-          "Total value transacted this month:",
-          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-accent text-base", children: "₹ 12.4 Cr" })
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { className: "font-body text-sm font-semibold text-[#F8F6F1] mb-4", children: "Quick Links" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "space-y-2", children: quickLinks.map((link) => /* @__PURE__ */ jsxRuntimeExports.jsx("li", { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+              "button",
+              {
+                type: "button",
+                onClick: () => handleNavClick(link.href),
+                className: "font-body text-sm text-white/50 hover:text-[#C9A84C] transition-colors",
+                "data-ocid": `footer_link_${link.label.toLowerCase()}`,
+                children: link.label
+              }
+            ) }, link.href)) })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { className: "font-body text-sm font-semibold text-[#F8F6F1] mb-4", children: "Service Areas" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "space-y-2", children: serviceAreas.map((area) => /* @__PURE__ */ jsxRuntimeExports.jsx("li", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-sm text-white/50 flex items-center gap-1.5", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx(MapPin, { className: "w-3 h-3 text-[#C9A84C]" }),
+              area
+            ] }) }, area)) })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { className: "font-body text-sm font-semibold text-[#F8F6F1] mb-4", children: "Contact Us" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "space-y-3", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-start gap-2", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(MapPin, { className: "w-4 h-4 text-[#C9A84C] mt-0.5 flex-shrink-0" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-sm text-white/50", children: "Nashik, Maharashtra, India" })
+              ] }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-2", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4 text-[#C9A84C] flex-shrink-0" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  "a",
+                  {
+                    href: "tel:91XXXXXXXXXX",
+                    className: "font-body text-sm text-white/50 hover:text-[#C9A84C] transition-colors",
+                    "data-ocid": "footer_phone",
+                    children: "+91 XXXXX XXXXX"
+                  }
+                )
+              ] }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-2", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx(MessageCircle, { className: "w-4 h-4 text-[#25D366] flex-shrink-0" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  "a",
+                  {
+                    href: "https://wa.me/91XXXXXXXXXX",
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    className: "font-body text-sm text-white/50 hover:text-[#25D366] transition-colors",
+                    "data-ocid": "footer_whatsapp",
+                    children: "WhatsApp Us"
+                  }
+                )
+              ] })
+            ] })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "border-t border-[#C9A84C]/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs text-white/40 text-center md:text-left", children: "Trusted Property & Builder Solutions Across Nashik Since 2017" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "font-body text-xs text-white/40", children: [
+            "© ",
+            (/* @__PURE__ */ new Date()).getFullYear(),
+            " Yeole Properties. All rights reserved."
+          ] })
         ] })
-      }
-    )
-  ] }) });
+      ] })
+    }
+  );
 }
+const trustIndicators = [
+  { icon: Star, text: "5.0 Rated Property Consultancy" },
+  { icon: Building2, text: "Builder & Construction Expertise" },
+  { icon: House, text: "Residential & Commercial Solutions" },
+  { icon: BadgeCheck, text: "Trusted Since 2017" }
+];
+const statCards = [
+  { label: "500+", sub: "Properties Listed" },
+  { label: "5.0★", sub: "Google Rating" },
+  { label: "Since 2017", sub: "8+ Years Experience" }
+];
 function HeroSection() {
   const ref = reactExports.useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end start"]
-  });
-  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "20%"]);
+  const { scrollY } = useScroll();
+  const bgY = useTransform(scrollY, [0, 600], [0, 80]);
   const handleScroll = (href) => {
     const el = document.querySelector(href);
     if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -27993,203 +28250,175 @@ function HeroSection() {
     {
       ref,
       id: "home",
-      className: "relative min-h-screen flex items-center justify-center overflow-hidden",
+      className: "relative min-h-screen flex items-center overflow-hidden",
       "data-ocid": "hero_section",
       children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(motion.div, { className: "absolute inset-0 z-0", style: { y: bgY }, children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "img",
-            {
-              src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=85",
-              alt: "Luxury South Delhi property interior",
-              className: "w-full h-full object-cover scale-110",
-              loading: "eager"
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-background/70" }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-b from-background/50 via-transparent to-background/90" })
-        ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-24 pb-28", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            motion.p,
-            {
-              initial: { opacity: 0, y: -12 },
-              animate: { opacity: 1, y: 0 },
-              transition: { duration: 0.5, delay: 0.1 },
-              className: "font-body text-xs uppercase tracking-[0.3em] text-accent mb-5",
-              children: "Royal Siyaram Estate · South Delhi"
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs(
-            motion.h1,
-            {
-              initial: { opacity: 0, y: 16 },
-              animate: { opacity: 1, y: 0 },
-              transition: { duration: 0.6, delay: 0.2 },
-              className: "font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-foreground leading-[1.05] tracking-tight mb-6",
-              children: [
-                "South Delhi's",
-                /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("em", { className: "text-accent not-italic", children: "Finest Properties." })
-              ]
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            motion.p,
-            {
-              initial: { opacity: 0, y: 12 },
-              animate: { opacity: 1, y: 0 },
-              transition: { duration: 0.5, delay: 0.35 },
-              className: "font-body text-base md:text-lg text-muted-foreground max-w-xl mx-auto mb-4",
-              children: "Curated real estate for discerning buyers, sellers, and investors across Lajpat Nagar, GK, Defence Colony & beyond."
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs(
-            motion.div,
-            {
-              initial: { opacity: 0 },
-              animate: { opacity: 1 },
-              transition: { duration: 0.4, delay: 0.45 },
-              className: "flex flex-wrap items-center justify-center gap-4 mb-10",
-              children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-muted-foreground flex items-center gap-1", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-accent text-sm", children: "★★★★★" }),
-                  "4.9 Google Rating"
-                ] }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-px h-4 bg-border" }),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-muted-foreground flex items-center gap-1.5", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx(BadgeCheck, { className: "w-3.5 h-3.5 text-accent" }),
-                  "Trusted by 500+ clients"
-                ] }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-px h-4 bg-border" }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-muted-foreground", children: "15+ years in South Delhi" })
-              ]
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs(
-            motion.div,
-            {
-              initial: { opacity: 0, y: 8 },
-              animate: { opacity: 1, y: 0 },
-              transition: { duration: 0.4, delay: 0.55 },
-              className: "flex flex-col sm:flex-row items-center justify-center gap-3 mb-12",
-              children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  "button",
-                  {
-                    type: "button",
-                    onClick: () => handleScroll("#properties"),
-                    className: "relative overflow-hidden px-8 py-3.5 bg-primary text-primary-foreground font-body text-sm font-medium rounded hover:opacity-90 transition-smooth w-full sm:w-auto group",
-                    "data-ocid": "hero_primary_button",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "relative z-10", children: "View Properties" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" })
-                    ]
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "button",
-                  {
-                    type: "button",
-                    onClick: () => handleScroll("#contact"),
-                    className: "px-8 py-3.5 border border-border text-foreground font-body text-sm rounded hover:border-primary hover:text-primary transition-smooth w-full sm:w-auto",
-                    "data-ocid": "hero_secondary_button",
-                    children: "Free Consultation"
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  "a",
-                  {
-                    href: "https://wa.me/919818077956",
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    className: "relative overflow-hidden px-8 py-3.5 bg-[#25D366] text-white font-body text-sm font-medium rounded hover:opacity-90 transition-smooth w-full sm:w-auto group",
-                    "data-ocid": "hero_whatsapp_button",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "relative z-10", children: "WhatsApp Us" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" })
-                    ]
-                  }
-                )
-              ]
-            }
-          ),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "absolute inset-0 z-0", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             motion.div,
             {
-              initial: { opacity: 0, y: 12 },
-              animate: { opacity: 1, y: 0 },
-              transition: { duration: 0.5, delay: 0.65 },
-              className: "bg-card/90 backdrop-blur-sm border border-border rounded-lg p-4 max-w-2xl mx-auto",
-              "data-ocid": "hero_search",
-              children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col sm:flex-row gap-3", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex-1 relative group", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx(Search, { className: "absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground group-focus-within:text-accent transition-colors duration-200" }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    "input",
-                    {
-                      type: "text",
-                      placeholder: "Location (Lajpat Nagar, GK, EOK...)",
-                      className: "w-full pl-9 pr-3 py-2.5 bg-input border border-border rounded text-sm font-body text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-ring focus:border-primary transition-all duration-200",
-                      "data-ocid": "hero_search_input",
-                      "aria-label": "Search by location"
-                    }
-                  )
-                ] }),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  "select",
-                  {
-                    className: "flex-shrink-0 px-3 py-2.5 bg-input border border-border rounded text-sm font-body text-foreground focus:outline-none focus:ring-1 focus:ring-ring focus:border-primary transition-all duration-200",
-                    "data-ocid": "hero_property_type_select",
-                    "aria-label": "Property type",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "", children: "Property Type" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "builder-floor", children: "Builder Floor" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "commercial-shop", children: "Commercial Shop" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "office-space", children: "Office Space" }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("option", { value: "apartment", children: "Residential Apartment" })
-                    ]
-                  }
-                ),
-                /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "button",
-                  {
-                    type: "button",
-                    onClick: () => handleScroll("#properties"),
-                    className: "flex-shrink-0 px-6 py-2.5 bg-primary text-primary-foreground font-body text-sm font-medium rounded hover:opacity-90 transition-smooth",
-                    "data-ocid": "hero_search_button",
-                    children: "Search"
-                  }
-                )
-              ] })
+              style: {
+                backgroundImage: "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=85')",
+                y: bgY
+              },
+              className: "absolute inset-0 bg-cover bg-center opacity-20"
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-br from-[#1A1A1A] via-[#0A0A0A] to-[#0A0A0A]" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            motion.div,
+            {
+              animate: {
+                x: [0, 30, -20, 0],
+                y: [0, -20, 30, 0],
+                scale: [1, 1.1, 0.95, 1]
+              },
+              transition: {
+                duration: 12,
+                repeat: Number.POSITIVE_INFINITY,
+                ease: "easeInOut"
+              },
+              className: "absolute top-1/4 right-1/4 w-96 h-96 bg-[#C9A84C]/10 rounded-full blur-[120px]"
             }
           )
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 16 },
-            animate: { opacity: 1, y: 0 },
-            transition: { duration: 0.5, delay: 0.85 },
-            className: "absolute bottom-8 left-1/2 -translate-x-1/2 z-10 w-full max-w-2xl px-4",
-            children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "bg-card/80 backdrop-blur-md border border-border rounded-full px-5 py-2.5 flex items-center justify-center gap-1 flex-wrap text-center", children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-muted-foreground", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-accent font-medium", children: "42" }),
-                " Properties in Lajpat Nagar"
-              ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-border mx-2", children: "•" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-muted-foreground", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-accent font-medium", children: "38" }),
-                " in GK"
-              ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-border mx-2", children: "•" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-muted-foreground", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-accent font-medium", children: "24" }),
-                " in Defence Colony"
-              ] })
-            ] })
-          }
-        )
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-0", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col md:flex-row items-center gap-12 md:gap-8", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "md:w-1/2 space-y-8", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs(
+              motion.div,
+              {
+                initial: { opacity: 0, y: 20 },
+                animate: { opacity: 1, y: 0 },
+                transition: { duration: 0.6 },
+                children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "inline-block text-[#C9A84C] text-xs uppercase tracking-[0.3em] font-body mb-4", children: "Yeole Properties · Nashik, Maharashtra" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "font-display text-4xl md:text-5xl lg:text-6xl text-white leading-[1.1] tracking-tight", children: [
+                    "Premium Property & Builder Solutions in",
+                    " ",
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[#C9A84C]", children: "Nashik" })
+                  ] })
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              motion.p,
+              {
+                initial: { opacity: 0, y: 16 },
+                animate: { opacity: 1, y: 0 },
+                transition: { duration: 0.5, delay: 0.15 },
+                className: "text-gray-400 text-lg max-w-lg leading-relaxed",
+                children: "Helping families and investors discover trusted residential, commercial, and investment properties through expert guidance and builder-backed confidence since 2017."
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              motion.div,
+              {
+                initial: { opacity: 0, y: 12 },
+                animate: { opacity: 1, y: 0 },
+                transition: { duration: 0.5, delay: 0.3 },
+                className: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+                children: trustIndicators.map((item, i) => {
+                  const Icon2 = item.icon;
+                  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    "div",
+                    {
+                      className: "flex items-center gap-2.5 text-sm text-gray-300",
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-4 h-4 text-[#10B981] flex-shrink-0" }),
+                        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: item.text })
+                      ]
+                    },
+                    item.text || `trust-${i}`
+                  );
+                })
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsxs(
+              motion.div,
+              {
+                initial: { opacity: 0, y: 12 },
+                animate: { opacity: 1, y: 0 },
+                transition: { duration: 0.5, delay: 0.45 },
+                className: "flex flex-col sm:flex-row gap-4",
+                children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    "button",
+                    {
+                      type: "button",
+                      onClick: () => handleScroll("#properties"),
+                      className: "bg-[#C9A84C] text-black font-bold px-8 py-4 rounded-lg hover:bg-[#D4AF37] transition-colors duration-300 flex items-center justify-center gap-2",
+                      "data-ocid": "hero_primary_button",
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx(TrendingUp, { className: "w-4 h-4" }),
+                        "Explore Properties"
+                      ]
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    "button",
+                    {
+                      type: "button",
+                      onClick: () => handleScroll("#contact"),
+                      className: "border border-[#C9A84C] text-[#C9A84C] px-8 py-4 rounded-lg hover:bg-[#C9A84C]/10 transition-colors duration-300 flex items-center justify-center gap-2",
+                      "data-ocid": "hero_secondary_button",
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-4 h-4" }),
+                        "Book Consultation"
+                      ]
+                    }
+                  )
+                ]
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "md:w-1/2 flex justify-center md:justify-end", children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            motion.div,
+            {
+              initial: { opacity: 0, y: 30 },
+              animate: { opacity: 1, y: 0 },
+              transition: { duration: 0.8, delay: 0.4, ease: "easeOut" },
+              className: "relative w-full max-w-[560px]",
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute -inset-1 rounded-2xl bg-gradient-to-tr from-[#C9A84C]/40 via-[#C9A84C]/10 to-transparent blur-lg" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative rounded-2xl overflow-hidden border border-[#C9A84C]/30 shadow-[0_0_40px_rgba(201,168,76,0.18)]", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    "img",
+                    {
+                      src: "/assets/generated/hero-luxury-property.dim_1200x800.jpg",
+                      alt: "Premium luxury residential property in Nashik",
+                      loading: "eager",
+                      className: "w-full h-[360px] md:h-[440px] object-cover"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/70 via-transparent to-transparent" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-bl from-[#0A0A0A]/30 via-transparent to-transparent" }),
+                  statCards.map((card, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    motion.div,
+                    {
+                      initial: { opacity: 0, y: 16 },
+                      animate: { opacity: 1, y: 0 },
+                      transition: { duration: 0.5, delay: 0.8 + i * 0.15 },
+                      className: "absolute bg-black/60 backdrop-blur-xl border border-[#C9A84C]/30 rounded-xl px-4 py-3 hover:border-[#C9A84C]/60 transition-all duration-300",
+                      style: {
+                        bottom: i === 2 ? "16px" : i === 1 ? "16px" : void 0,
+                        top: i === 0 ? "16px" : void 0,
+                        left: i === 1 ? "16px" : i === 0 ? "16px" : void 0,
+                        right: i === 2 ? "16px" : void 0
+                      },
+                      "data-ocid": `hero.stat_card.${i + 1}`,
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xl font-display text-[#C9A84C] leading-none", children: card.label }),
+                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xs text-white/70 font-body mt-0.5", children: card.sub })
+                      ]
+                    },
+                    card.label || `stat-${i}`
+                  ))
+                ] })
+              ]
+            }
+          ) })
+        ] }) })
       ]
     }
   );
@@ -28197,68 +28426,70 @@ function HeroSection() {
 const locations = [
   {
     id: "loc-001",
-    name: "Lajpat Nagar",
-    tagline: "Prime residential & commercial hub",
-    propertyCount: 42,
+    name: "Indira Nagar",
+    tagline: "Premium residential & commercial hub",
+    propertyCount: 56,
     imageUrl: "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80",
-    avgPrice: "₹ 1.8 Cr"
+    avgPrice: "₹ 1.2 Cr"
   },
   {
     id: "loc-002",
-    name: "Greater Kailash – I",
-    tagline: "Upscale builder floors & boutique retail",
-    propertyCount: 38,
+    name: "Gangapur Road",
+    tagline: "Upscale villas & luxury homes",
+    propertyCount: 43,
     imageUrl: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80",
-    avgPrice: "₹ 3.2 Cr"
-  },
-  {
-    id: "loc-003",
-    name: "Greater Kailash – II",
-    tagline: "Luxury floors & prestigious addresses",
-    propertyCount: 31,
-    imageUrl: "https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=600&q=80",
     avgPrice: "₹ 2.8 Cr"
   },
   {
+    id: "loc-003",
+    name: "Pathardi Phata",
+    tagline: "Fast-growing investment corridor",
+    propertyCount: 38,
+    imageUrl: "https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=600&q=80",
+    avgPrice: "₹ 55 Lakh"
+  },
+  {
     id: "loc-004",
-    name: "East of Kailash",
-    tagline: "Sought-after family neighbourhood",
-    propertyCount: 27,
+    name: "College Road",
+    tagline: "Commercial & educational district",
+    propertyCount: 31,
     imageUrl: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80",
-    avgPrice: "₹ 2.1 Cr"
+    avgPrice: "₹ 85 Lakh"
   },
   {
     id: "loc-005",
-    name: "Defence Colony",
-    tagline: "Premium offices & independent floors",
-    propertyCount: 24,
+    name: "Mumbai Highway Zone",
+    tagline: "Premium highway-facing properties",
+    propertyCount: 27,
     imageUrl: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80",
-    avgPrice: "₹ 4.5 Cr"
-  },
-  {
-    id: "loc-006",
-    name: "Kailash Colony",
-    tagline: "Gated communities & modern apartments",
-    propertyCount: 19,
-    imageUrl: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80",
-    avgPrice: "₹ 1.9 Cr"
+    avgPrice: "₹ 1.5 Cr"
   }
 ];
-const whySouthDelhi = [
+const locationInsights = [
   {
-    icon: TramFront,
-    title: "Premium Connectivity",
-    text: "Metro, Ring Road, and airport access within 20 mins from every key locality."
+    insight: "Premium residential & commercial hub with 15% YoY appreciation",
+    priceRange: "₹80L – ₹3Cr",
+    trend: "up"
   },
   {
-    icon: ShieldCheck,
-    title: "Established Neighbourhoods",
-    text: "40+ year mature residential zones with deep community roots and strong infrastructure."
+    insight: "Upscale villas & luxury homes, Nashik's Beverly Hills",
+    priceRange: "₹1.5Cr – ₹5Cr",
+    trend: "up"
   },
   {
-    icon: TrendingUp,
-    title: "High ROI",
-    text: "South Delhi properties appreciate 8–12% annually, consistently outpacing NCR averages."
+    insight: "Fast-growing investment corridor with infrastructure boom",
+    priceRange: "₹35L – ₹1.2Cr",
+    trend: "up"
+  },
+  {
+    insight: "Commercial & educational district, high rental demand",
+    priceRange: "₹60L – ₹2Cr",
+    trend: "up"
+  },
+  {
+    insight: "Premium highway-facing properties, excellent connectivity",
+    priceRange: "₹1Cr – ₹4Cr",
+    trend: "up"
   }
 ];
 function LocationsSection() {
@@ -28266,108 +28497,64 @@ function LocationsSection() {
     "section",
     {
       id: "locations",
-      className: "py-24 md:py-32 bg-muted/30",
+      className: "py-24 md:py-32 bg-[#0A0A0A]",
       "data-ocid": "locations_section",
       children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs(
           motion.div,
           {
-            initial: { opacity: 0, y: 12 },
+            initial: { opacity: 0, y: 20 },
             whileInView: { opacity: 1, y: 0 },
             viewport: { once: true },
-            transition: { duration: 0.45 },
-            className: "mb-12 md:mb-16",
+            transition: { duration: 0.6, ease: "easeOut" },
+            className: "mb-12 text-center",
             children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-3", children: "Where We Operate" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-foreground mb-4 leading-tight", children: "South Delhi's Prime Localities" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-muted-foreground max-w-xl", children: "We have the deepest inventory and market intelligence in these six high-value micro-markets." })
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "inline-block text-[#C9A84C] text-xs uppercase tracking-[0.3em] font-body mb-3", children: "MARKET EXPERTISE" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-white mb-4 leading-tight", children: "Deep Understanding of Nashik's Growing Real Estate Market" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-gray-400 text-base max-w-2xl mx-auto font-body", children: "We know every micro-market, every growth corridor, and every investment opportunity in Nashik." })
             ]
           }
         ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-16", children: locations.map((loc, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 16 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true, margin: "-80px" },
-            transition: { duration: 0.4, delay: i * 0.08 },
-            className: "group relative h-56 rounded-xl overflow-hidden cursor-pointer shadow-subtle hover:shadow-luxury",
-            "data-ocid": `locations.item.${i + 1}`,
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                "img",
-                {
-                  src: loc.imageUrl,
-                  alt: loc.name,
-                  loading: "lazy",
-                  className: "absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.08]"
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "absolute inset-0 p-5 flex flex-col justify-end", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1.5 mb-1", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx(MapPin, { className: "w-3.5 h-3.5 text-accent flex-shrink-0" }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-display text-lg text-foreground leading-tight", children: loc.name })
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6", children: locations.map((loc, i) => {
+          const insight = locationInsights[i];
+          return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            motion.div,
+            {
+              initial: { opacity: 0, y: 28 },
+              whileInView: { opacity: 1, y: 0 },
+              viewport: { once: true, margin: "-80px" },
+              transition: { duration: 0.5, delay: i * 0.1, ease: "easeOut" },
+              whileHover: { y: -5, transition: { duration: 0.3 } },
+              className: "group bg-white/5 backdrop-blur-xl border border-[#C9A84C]/20 rounded-2xl p-6 hover:border-[#C9A84C]/60 hover:shadow-[0_8px_30px_rgba(201,168,76,0.15)] transition-all duration-300",
+              "data-ocid": `locations.item.${i + 1}`,
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-2 mb-3", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(MapPin, { className: "w-5 h-5 text-[#C9A84C]" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-display text-xl text-[#C9A84C]", children: loc.name })
                 ] }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs text-muted-foreground mb-2", children: loc.tagline }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-gray-300 text-sm mb-4 leading-relaxed", children: insight.insight }),
                 /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center justify-between", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-accent", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs text-gray-400 bg-white/10 px-3 py-1.5 rounded-full", children: insight.priceRange }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1 text-[#10B981]", children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowUpRight, { className: "w-4 h-4" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs font-medium", children: "Trending Up" })
+                  ] })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-4 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-gray-500", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
                     loc.propertyCount,
                     " listings"
                   ] }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "font-body text-xs text-foreground font-medium", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
                     "Avg. ",
                     loc.avgPrice
                   ] })
                 ] })
-              ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "flex items-center gap-1.5 font-body text-sm text-foreground bg-card/90 backdrop-blur-sm px-4 py-2 rounded-full border border-border translate-y-2 group-hover:translate-y-0 transition-transform duration-300", children: [
-                "Explore Properties",
-                /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowRight, { className: "w-3.5 h-3.5 text-accent" })
-              ] }) })
-            ]
-          },
-          loc.id
-        )) }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 16 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true, margin: "-80px" },
-            transition: { duration: 0.45 },
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-6", children: "Why South Delhi?" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 md:grid-cols-3 gap-5", children: whySouthDelhi.map((item, i) => {
-                const Icon2 = item.icon;
-                return /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                  motion.div,
-                  {
-                    initial: { opacity: 0, y: 12 },
-                    whileInView: { opacity: 1, y: 0 },
-                    viewport: { once: true, margin: "-60px" },
-                    transition: { duration: 0.4, delay: i * 0.1 },
-                    className: "flex gap-4 p-5 bg-card border border-border rounded-lg hover:border-primary/40 transition-smooth",
-                    children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-10 h-10 rounded bg-primary/10 border border-primary/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-                        Icon2,
-                        {
-                          className: "w-4.5 h-4.5 text-accent",
-                          style: { width: 18, height: 18 }
-                        }
-                      ) }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { className: "font-body text-sm font-semibold text-foreground mb-1", children: item.title }),
-                        /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs text-muted-foreground leading-relaxed", children: item.text })
-                      ] })
-                    ]
-                  },
-                  item.title
-                );
-              }) })
-            ]
-          }
-        )
+              ]
+            },
+            loc.id
+          );
+        }) })
       ] })
     }
   );
@@ -28375,531 +28562,184 @@ function LocationsSection() {
 const properties = [
   {
     id: "prop-001",
-    title: "Spacious 4 BHK Builder Floor",
-    type: "Builder Floor",
-    location: "Lajpat Nagar – II, New Delhi",
-    price: "₹ 3.2 Cr",
-    area: "2,400 sqft",
-    tags: ["Ready to Move", "Ground Floor", "Prime Location"],
-    description: "Sun-facing 4 BHK builder floor with modular kitchen, 3 bathrooms, and a private garden. Prime connectivity to Metro and market.",
+    title: "Premium 3 BHK Villa",
+    type: "Residential Villa",
+    location: "Indira Nagar, Nashik",
+    price: "₹ 1.85 Cr",
+    area: "2,200 sqft",
+    tags: ["Ready to Move", "Garden", "Gated Community"],
+    description: "Luxurious 3 BHK villa with private garden, modular kitchen, and premium fittings. Located in the heart of Indira Nagar with excellent connectivity.",
     imageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
     badge: "Hot Deal"
   },
   {
     id: "prop-002",
-    title: "Premium 3 BHK Builder Floor",
-    type: "Builder Floor",
-    location: "Greater Kailash – I, New Delhi",
-    price: "₹ 4.5 Cr",
-    area: "2,800 sqft",
-    tags: ["Negotiable", "First Floor", "Fully Furnished"],
-    description: "Elegantly designed 3 BHK in the heart of GK-1. Semi-furnished with premium finishes, dedicated parking, and 24/7 security.",
+    title: "4 BHK Independent Bungalow",
+    type: "Residential Villa",
+    location: "Gangapur Road, Nashik",
+    price: "₹ 3.2 Cr",
+    area: "3,500 sqft",
+    tags: ["Corner Plot", "Swimming Pool", "Premium"],
+    description: "Stunning independent bungalow on Gangapur Road with swimming pool, landscaped garden, and modern architecture. Perfect for luxury living.",
     imageUrl: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"
   },
   {
     id: "prop-003",
-    title: "Luxury 5 BHK Independent Floor",
-    type: "Builder Floor",
-    location: "Greater Kailash – II, New Delhi",
-    price: "₹ 6.8 Cr",
-    area: "3,600 sqft",
-    tags: ["Premium", "Terrace Rights", "Vastu Compliant"],
-    description: "Expansive 5 BHK spread across a full floor with private terrace. High-end Italian marble flooring, designer bathrooms, and landscaped garden.",
+    title: "Commercial Shop – Prime Location",
+    type: "Commercial Shop",
+    location: "College Road, Nashik",
+    price: "₹ 95 Lakh",
+    area: "450 sqft",
+    tags: ["High Footfall", "Main Road", "Ready Possession"],
+    description: "Strategically located commercial shop on College Road with excellent visibility and high footfall. Ideal for retail or showroom.",
+    imageUrl: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80",
+    badge: "Investment"
+  },
+  {
+    id: "prop-004",
+    title: "2 BHK Premium Apartment",
+    type: "Residential Apartment",
+    location: "Pathardi Phata, Nashik",
+    price: "₹ 68 Lakh",
+    area: "1,150 sqft",
+    tags: ["New Launch", "Modern Amenities", "Parking"],
+    description: "Modern 2 BHK apartment in a gated community with clubhouse, gym, and children's play area. Great investment opportunity.",
+    imageUrl: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80"
+  },
+  {
+    id: "prop-005",
+    title: "5 BHK Luxury Villa",
+    type: "Residential Villa",
+    location: "Mumbai Highway Zone, Nashik",
+    price: "₹ 4.5 Cr",
+    area: "4,200 sqft",
+    tags: ["Premium", "Smart Home", "Theater Room"],
+    description: "Ultra-luxury 5 BHK smart villa with home automation, private theater, and infinity pool. The pinnacle of Nashik luxury living.",
     imageUrl: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
     badge: "New Listing"
   },
   {
-    id: "prop-004",
-    title: "Commercial Shop – Ground Floor",
-    type: "Commercial Shop",
-    location: "East of Kailash, New Delhi",
-    price: "₹ 1.8 Cr",
-    area: "350 sqft",
-    tags: ["High Footfall", "Corner Plot", "Ready Possession"],
-    description: "Strategically located ground-floor commercial shop on the main market road. Ideal for retail, salon, or financial services.",
-    imageUrl: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80"
-  },
-  {
-    id: "prop-005",
-    title: "Corporate Office Space – 2nd Floor",
+    id: "prop-006",
+    title: "Commercial Office Space",
     type: "Office Space",
-    location: "Defence Colony, New Delhi",
-    price: "₹ 2.4 Cr",
-    area: "1,200 sqft",
-    tags: ["IT Ready", "Parking Included", "Lift Access"],
-    description: "Modern plug-and-play office space ideal for corporate setups. False ceiling, modular workstations, dedicated server room, and parking.",
+    location: "Gangapur Road, Nashik",
+    price: "₹ 1.4 Cr",
+    area: "1,800 sqft",
+    tags: ["IT Ready", "Lift", "Parking"],
+    description: "Modern plug-and-play office space ideal for corporate setups. False ceiling, modular workstations, and ample parking.",
     imageUrl: "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=800&q=80"
   },
   {
-    id: "prop-006",
-    title: "3 BHK Premium Apartment",
-    type: "Residential Apartment",
-    location: "Kailash Colony, New Delhi",
-    price: "₹ 2.9 Cr",
-    area: "1,800 sqft",
-    tags: ["Gated Society", "Ready to Move", "Club House"],
-    description: "Well-appointed 3 BHK apartment in a gated society with club house, swimming pool, and round-the-clock security. Metro accessible.",
-    imageUrl: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
-    badge: "Hot Deal"
-  },
-  {
     id: "prop-007",
-    title: "4 BHK Builder Floor – First Floor",
+    title: "3 BHK Builder Floor",
     type: "Builder Floor",
-    location: "East of Kailash, New Delhi",
-    price: "₹ 3.8 Cr",
-    area: "2,600 sqft",
-    tags: ["Negotiable", "Newly Renovated", "Stilt Parking"],
-    description: "Freshly renovated 4 BHK on first floor with stilt parking. Separate servant quarters, spacious rooms, proximity to EOK market.",
+    location: "Indira Nagar, Nashik",
+    price: "₹ 1.2 Cr",
+    area: "1,600 sqft",
+    tags: ["Negotiable", "Stilt Parking", "Vastu"],
+    description: "Well-designed 3 BHK builder floor with stilt parking and Vastu-compliant layout. Close to schools and hospitals.",
     imageUrl: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80"
   },
   {
     id: "prop-008",
-    title: "Boutique Commercial – Main Market",
-    type: "Commercial Shop",
-    location: "Lajpat Nagar – IV, New Delhi",
-    price: "₹ 2.2 Cr",
-    area: "480 sqft",
-    tags: ["Prime Frontage", "Air Conditioned", "Power Backup"],
-    description: "Premium commercial unit in the bustling Lajpat Nagar main market. Full glass frontage, AC installed, power backup.",
-    imageUrl: "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=800&q=80"
+    title: "Residential Plot",
+    type: "Plot",
+    location: "Pathardi Phata, Nashik",
+    price: "₹ 42 Lakh",
+    area: "2,000 sqft",
+    tags: ["Clear Title", "Corner Plot", "Investment"],
+    description: "Clear-title residential plot in fast-developing Pathardi Phata area. Excellent appreciation potential with infrastructure development underway.",
+    imageUrl: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80",
+    badge: "Investment"
   }
 ];
-const FILTERS = [
-  "All",
-  "Builder Floor",
-  "Commercial Shop",
-  "Office Space",
-  "Residential Apartment"
-];
-function PropertyCard({
-  property,
-  index: index2
-}) {
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
-    motion.div,
-    {
-      initial: { opacity: 0, y: 20 },
-      whileInView: { opacity: 1, y: 0 },
-      viewport: { once: true, margin: "-80px" },
-      transition: { duration: 0.45, delay: index2 * 0.07 },
-      whileHover: { y: -4 },
-      className: "group block bg-card border border-border rounded-lg overflow-hidden hover:border-primary/50 transition-smooth shadow-subtle hover:shadow-luxury cursor-pointer",
-      "data-ocid": `properties.item.${index2 + 1}`,
-      children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative overflow-hidden h-52", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "img",
-            {
-              src: property.imageUrl,
-              alt: property.title,
-              loading: "lazy",
-              className: "w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.08]"
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-background/60 to-transparent" }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-background/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "flex items-center gap-2 font-body text-sm text-foreground bg-card/90 backdrop-blur-sm px-4 py-2 rounded-full border border-border", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx(Eye, { className: "w-4 h-4 text-accent" }),
-            "View Details"
-          ] }) }),
-          property.badge && /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "span",
-            {
-              className: `absolute top-3 left-3 font-body text-xs font-medium px-2.5 py-1 rounded-full ${property.badge === "Hot Deal" ? "bg-red-900/80 text-red-200 border border-red-700/50" : "bg-primary/20 text-accent border border-primary/30"}`,
-              children: property.badge
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "span",
-            {
-              className: `absolute font-body text-xs font-medium px-2 py-1 rounded bg-secondary text-secondary-foreground border border-border ${property.badge ? "top-3 right-3" : "top-3 left-3"}`,
-              children: property.type
-            }
-          ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute bottom-3 left-3 font-body text-xs px-2 py-0.5 rounded bg-background/80 backdrop-blur-sm text-muted-foreground border border-border/50", children: property.area })
-        ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "p-5", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-start justify-between gap-2 mb-2", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-display text-base text-foreground leading-snug flex-1 min-w-0", children: property.title }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-lg text-accent whitespace-nowrap", children: property.price })
-          ] }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs text-muted-foreground mb-3", children: property.location }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-sm text-muted-foreground line-clamp-2 mb-4", children: property.description }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex flex-wrap gap-1.5 mb-4", children: property.tags.map((tag) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "span",
-            {
-              className: "font-body text-xs px-2 py-0.5 rounded-full border border-border text-muted-foreground",
-              children: tag
-            },
-            tag
-          )) }),
-          /* @__PURE__ */ jsxRuntimeExports.jsxs(
-            "a",
-            {
-              href: "tel:9818077956",
-              className: "flex items-center justify-center gap-1.5 w-full py-2.5 bg-primary text-primary-foreground font-body text-xs font-medium rounded hover:opacity-90 transition-smooth",
-              "data-ocid": `properties.call_button.${index2 + 1}`,
-              onClick: (e) => e.stopPropagation(),
-              children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx(Phone, { className: "w-3.5 h-3.5" }),
-                "Call Now"
-              ]
-            }
-          )
-        ] })
-      ]
-    }
-  );
-}
 function PropertiesSection() {
-  const [activeFilter, setActiveFilter] = reactExports.useState("All");
-  const filtered = activeFilter === "All" ? properties : properties.filter((p) => p.type === activeFilter);
+  const displayProperties = properties.slice(0, 6);
   return /* @__PURE__ */ jsxRuntimeExports.jsx(
     "section",
     {
       id: "properties",
-      className: "py-24 md:py-32 bg-background",
+      className: "py-24 md:py-32 bg-[#F8F6F1]",
       "data-ocid": "properties_section",
       children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs(
           motion.div,
           {
-            initial: { opacity: 0, y: 12 },
+            initial: { opacity: 0, y: 20 },
             whileInView: { opacity: 1, y: 0 },
             viewport: { once: true },
-            transition: { duration: 0.45 },
-            className: "mb-8",
+            transition: { duration: 0.6, ease: "easeOut" },
+            className: "mb-12 text-center",
             children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-3", children: "Featured Properties" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-foreground mb-3 leading-tight", children: "Handpicked Listings" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-muted-foreground max-w-xl", children: "Handpicked premium properties in South Delhi's most sought-after addresses." })
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "inline-block text-[#C9A84C] text-xs uppercase tracking-[0.3em] font-body mb-3", children: "FEATURED PROPERTIES" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-[#0A0A0A] mb-4 leading-tight", children: "Premium Properties in Nashik" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-gray-600 text-base max-w-xl mx-auto font-body", children: "Handpicked luxury properties across Nashik's most sought-after locations." })
             ]
           }
         ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8", children: displayProperties.map((property, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
           motion.div,
           {
-            initial: { opacity: 0, y: 8 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true },
-            transition: { duration: 0.35, delay: 0.1 },
-            className: "flex flex-wrap gap-2 mb-10",
-            children: FILTERS.map((f) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-              "button",
-              {
-                type: "button",
-                onClick: () => setActiveFilter(f),
-                className: `font-body text-xs px-4 py-2 rounded-full border transition-smooth ${activeFilter === f ? "bg-primary text-primary-foreground border-primary" : "border-border text-muted-foreground hover:border-primary/40 hover:text-foreground"}`,
-                "data-ocid": `properties.filter.${f.toLowerCase().replace(/ /g, "_")}`,
-                children: f
-              },
-              f
-            ))
-          }
-        ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6", children: filtered.map((property, i) => /* @__PURE__ */ jsxRuntimeExports.jsx(PropertyCard, { property, index: i }, property.id)) })
-      ] })
-    }
-  );
-}
-const services = [
-  {
-    id: "svc-001",
-    iconName: "Home",
-    title: "Property Purchase",
-    description: "End-to-end assistance sourcing builder floors, apartments, and independent houses across South Delhi's most desirable localities.",
-    benefit: "Verified listings, transparent pricing, zero hidden fees",
-    imageUrl: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=200&q=80",
-    processLabel: "3-step verified process",
-    number: "01"
-  },
-  {
-    id: "svc-002",
-    iconName: "KeyRound",
-    title: "Rental Assistance",
-    description: "Find the perfect rental property—residential or commercial—with our curated inventory and expert negotiation on your behalf.",
-    benefit: "Quick possession, negotiated rent, hassle-free agreements",
-    imageUrl: "https://images.unsplash.com/photo-1449844908441-8829872d2607?w=200&q=80",
-    processLabel: "Starting from ₹25,000/mo",
-    number: "02"
-  },
-  {
-    id: "svc-003",
-    iconName: "Building2",
-    title: "Commercial Leasing",
-    description: "Strategically placed retail shops, showrooms, and office spaces for businesses looking to establish or expand in South Delhi.",
-    benefit: "High-footfall locations, long-term leases, fit-out support",
-    imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=200&q=80",
-    processLabel: "50+ commercial properties",
-    number: "03"
-  },
-  {
-    id: "svc-004",
-    iconName: "Handshake",
-    title: "Real Estate Consulting",
-    description: "Data-backed market insights and portfolio advisory for investors and families making long-term property decisions in Delhi NCR.",
-    benefit: "Market intelligence, valuation reports, ROI forecasting",
-    imageUrl: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=200&q=80",
-    processLabel: "Free first consultation",
-    number: "04"
-  }
-];
-const iconMap = {
-  Home: House,
-  KeyRound,
-  Building2,
-  Handshake
-};
-const processSteps = [
-  "Understand Needs",
-  "Match Properties",
-  "Site Visits",
-  "Close Deal"
-];
-function ServicesSection() {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(
-    "section",
-    {
-      id: "services",
-      className: "py-24 md:py-32 bg-background",
-      "data-ocid": "services_section",
-      children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 12 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true },
-            transition: { duration: 0.45 },
-            className: "mb-12 md:mb-16",
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-3", children: "What We Do" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-foreground mb-4 leading-tight", children: "Our Services" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-muted-foreground max-w-xl", children: "Full-spectrum real estate support — from finding your dream property to closing the deal." })
-            ]
-          }
-        ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 md:grid-cols-2 gap-6 mb-16", children: services.map((svc, i) => {
-          const Icon2 = iconMap[svc.iconName] ?? House;
-          return /* @__PURE__ */ jsxRuntimeExports.jsxs(
-            motion.div,
-            {
-              initial: { opacity: 0, y: 16 },
-              whileInView: { opacity: 1, y: 0 },
-              viewport: { once: true, margin: "-80px" },
-              transition: { duration: 0.45, delay: i * 0.1 },
-              whileHover: { y: -4 },
-              className: "relative overflow-hidden flex gap-5 p-6 md:p-8 bg-card border border-border rounded-lg hover:border-primary/50 transition-smooth group",
-              "data-ocid": `services.item.${i + 1}`,
-              children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute top-2 right-4 font-display text-8xl text-accent opacity-[0.04] leading-none pointer-events-none select-none", children: svc.number }),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex flex-col items-start gap-4 flex-shrink-0", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-12 h-12 rounded bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-smooth", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-5 h-5 text-accent" }) }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-16 h-16 rounded-lg overflow-hidden border border-border flex-shrink-0", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    "img",
-                    {
-                      src: svc.imageUrl,
-                      alt: svc.title,
-                      loading: "lazy",
-                      className: "w-full h-full object-cover"
-                    }
-                  ) })
-                ] }),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "min-w-0 flex-1", children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-display text-lg text-foreground mb-2", children: svc.title }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-sm text-muted-foreground mb-3 leading-relaxed", children: svc.description }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "inline-flex items-center gap-1.5 font-body text-xs text-accent border border-primary/30 rounded-full px-3 py-1 mb-3", children: [
-                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-accent", children: "✓" }),
-                    svc.benefit
-                  ] }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1.5 font-body text-xs text-muted-foreground", children: [
-                    /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowRight, { className: "w-3.5 h-3.5 text-accent" }),
-                    svc.processLabel
-                  ] })
-                ] })
-              ]
-            },
-            svc.id
-          );
-        }) }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 16 },
+            initial: { opacity: 0, y: 32 },
             whileInView: { opacity: 1, y: 0 },
             viewport: { once: true, margin: "-80px" },
-            transition: { duration: 0.45 },
-            className: "bg-card border border-border rounded-xl p-6 md:p-8",
+            transition: { duration: 0.5, delay: i * 0.08, ease: "easeOut" },
+            whileHover: { y: -6, transition: { duration: 0.3 } },
+            className: "group bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-[0_12px_40px_rgba(201,168,76,0.2)] transition-all duration-300",
+            "data-ocid": `properties.item.${i + 1}`,
             children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-6", children: "How We Work" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex flex-wrap md:flex-nowrap items-center gap-2 md:gap-0", children: processSteps.map((step, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
-                "div",
-                {
-                  className: "flex items-center gap-2 flex-1 min-w-0",
-                  children: [
-                    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-2 min-w-0", children: [
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-shrink-0 w-7 h-7 rounded-full bg-primary/15 border border-primary/30 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-accent font-medium", children: i + 1 }) }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-sm text-foreground whitespace-nowrap", children: step })
-                    ] }),
-                    i < processSteps.length - 1 && /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowRight, { className: "w-3.5 h-3.5 text-accent flex-shrink-0 mx-1 hidden md:block" })
-                  ]
-                },
-                step
-              )) })
-            ]
-          }
-        )
-      ] })
-    }
-  );
-}
-const testimonials = [
-  {
-    id: "test-001",
-    name: "Rajiv Malhotra",
-    role: "Property Investor, GK",
-    propertyLabel: "Bought a Builder Floor, Greater Kailash – II",
-    review: "Royal Siyaram Estate found us our dream home in Greater Kailash within 3 weeks. Their market knowledge is unmatched and the process was seamless. Highly recommended for anyone serious about South Delhi properties.",
-    rating: 5,
-    avatarInitials: "RM",
-    avatarHue: 30
-  },
-  {
-    id: "test-002",
-    name: "Priya Sharma",
-    role: "Working Professional",
-    propertyLabel: "Rented a 2 BHK, Lajpat Nagar",
-    review: "I was amazed by the professionalism. They understood my budget, shortlisted only the best options, and negotiated a great rent on my behalf. The property is exactly what I was looking for.",
-    rating: 5,
-    avatarInitials: "PS",
-    avatarHue: 200
-  },
-  {
-    id: "test-003",
-    name: "Arun Kapoor",
-    role: "Business Owner",
-    propertyLabel: "Leased Commercial Space, Defence Colony",
-    review: "Expanded my business to Defence Colony with their help. They handled everything from sourcing to documentation. A team that truly understands the commercial real estate landscape in Delhi.",
-    rating: 5,
-    avatarInitials: "AK",
-    avatarHue: 150
-  },
-  {
-    id: "test-004",
-    name: "Sunita Verma",
-    role: "Homeowner",
-    propertyLabel: "Sold a Builder Floor, East of Kailash",
-    review: "Sold my builder floor at the right price without months of waiting. Their network of genuine buyers is what makes them different. Transparent, fast, and trustworthy.",
-    rating: 5,
-    avatarInitials: "SV",
-    avatarHue: 260
-  },
-  {
-    id: "test-005",
-    name: "Deepak Nair",
-    role: "NRI Investor",
-    propertyLabel: "Purchased Apartment, Kailash Colony",
-    review: "Managing a purchase from abroad is always stressful, but Royal Siyaram made it effortless. Regular updates, virtual tours, and complete paperwork support. Couldn't have asked for more.",
-    rating: 5,
-    avatarInitials: "DN",
-    avatarHue: 320
-  },
-  {
-    id: "test-006",
-    name: "Meera Joshi",
-    role: "Corporate Executive",
-    propertyLabel: "Rented Office Space, Defence Colony",
-    review: "Found a premium office space in Defence Colony within our tight deadline and budget. Their commercial inventory is exceptional and the team is incredibly responsive.",
-    rating: 5,
-    avatarInitials: "MJ",
-    avatarHue: 95
-  }
-];
-const STAR_KEYS = ["s1", "s2", "s3", "s4", "s5"];
-function StarRating({ rating }) {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex gap-0.5", children: STAR_KEYS.map((k, i) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-    "svg",
-    {
-      className: `w-4 h-4 ${i < rating ? "text-accent" : "text-muted"}`,
-      fill: "currentColor",
-      viewBox: "0 0 20 20",
-      "aria-hidden": "true",
-      children: /* @__PURE__ */ jsxRuntimeExports.jsx("path", { d: "M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" })
-    },
-    k
-  )) });
-}
-function TestimonialsSection() {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(
-    "section",
-    {
-      className: "py-24 md:py-32 bg-background",
-      "data-ocid": "testimonials_section",
-      children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 12 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true },
-            transition: { duration: 0.45 },
-            className: "mb-10",
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-accent mb-3", children: "Client Stories" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-foreground mb-4 leading-tight", children: "What Our Clients Say" }),
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex flex-wrap items-center gap-3 mt-4", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "inline-flex items-center gap-3 bg-card border border-border rounded-full px-5 py-2.5", children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-xl text-accent", children: "4.9/5" }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-px h-4 bg-border" }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx(StarRating, { rating: 5 }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-px h-4 bg-border" }),
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-muted-foreground", children: "127 verified reviews" })
-              ] }) })
-            ]
-          }
-        ),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-5 overflow-x-auto md:overflow-visible pb-4 md:pb-0 snap-x snap-mandatory md:snap-none scrollbar-none", children: testimonials.map((t, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
-          motion.div,
-          {
-            initial: { opacity: 0, y: 16 },
-            whileInView: { opacity: 1, y: 0 },
-            viewport: { once: true, margin: "-60px" },
-            transition: { duration: 0.45, delay: i * 0.08 },
-            className: "relative flex-shrink-0 w-72 md:w-auto snap-start p-6 bg-card border border-border rounded-xl",
-            "data-ocid": `testimonials.item.${i + 1}`,
-            children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                "span",
-                {
-                  className: "absolute top-4 right-5 font-display text-6xl text-accent opacity-[0.06] leading-none pointer-events-none select-none",
-                  "aria-hidden": "true",
-                  children: '"'
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(StarRating, { rating: t.rating }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "font-body text-sm text-muted-foreground leading-relaxed my-4 italic", children: [
-                '"',
-                t.review,
-                '"'
-              ] }),
-              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-3 mt-auto", children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative h-[280px] overflow-hidden", children: [
                 /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "div",
+                  "img",
                   {
-                    className: "w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 border border-border",
-                    style: {
-                      background: `radial-gradient(circle at 40% 40%, oklch(0.35 0.12 ${t.avatarHue}), oklch(0.18 0.04 ${t.avatarHue}))`
-                    },
-                    children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-sm text-foreground", children: t.avatarInitials })
+                    src: property.imageUrl,
+                    alt: property.title,
+                    loading: "lazy",
+                    className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   }
                 ),
-                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-foreground", children: t.name }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-xs text-accent", children: t.propertyLabel })
-                ] })
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute top-4 left-4 bg-[#C9A84C] text-black text-xs font-bold px-3 py-1.5 rounded-full", children: property.type }),
+                property.badge && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute top-4 right-4 bg-red-600 text-white text-xs font-bold px-3 py-1.5 rounded-full", children: property.badge })
+              ] }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "p-6", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex items-start justify-between gap-2 mb-2", children: /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-display text-lg text-[#0A0A0A] leading-snug flex-1 min-w-0", children: property.title }) }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xl font-bold text-[#0A0A0A] mb-2", children: property.price }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1.5 text-gray-500 text-sm mb-3", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(MapPin, { className: "w-4 h-4 text-[#C9A84C]" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: property.location })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-4 text-gray-500 text-xs mb-4", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1", children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(Bed, { className: "w-3.5 h-3.5" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: property.area })
+                  ] }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1", children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(Ruler, { className: "w-3.5 h-3.5" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: property.tags[0] || "Premium" })
+                  ] }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1", children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(Car, { className: "w-3.5 h-3.5" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Parking" })
+                  ] })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-1.5 mb-4", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(Shield, { className: "w-4 h-4 text-[#C9A84C]" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs text-[#C9A84C] font-medium", children: "Builder Verified" })
+                ] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  "button",
+                  {
+                    type: "button",
+                    className: "w-full bg-[#0A0A0A] text-white font-medium py-3 rounded-lg hover:bg-[#C9A84C] hover:text-black transition-colors duration-300",
+                    "data-ocid": `properties.details_button.${i + 1}`,
+                    children: "Get Details"
+                  }
+                )
               ] })
             ]
           },
-          t.id
+          property.id
         )) })
       ] })
     }
@@ -28909,45 +28749,37 @@ const stats = [
   {
     value: 500,
     suffix: "+",
-    label: "Deals Closed",
-    sublabel: "Closed deals since 2009",
-    icon: Trophy
-  },
-  {
-    value: 15,
-    suffix: "+",
-    label: "Years of Expertise",
-    sublabel: "South Delhi specialists",
-    icon: Clock
-  },
-  {
-    value: 1200,
-    suffix: "+",
-    label: "Clients Served",
-    sublabel: "Families helped across Delhi NCR",
+    label: "Happy Families",
+    sublabel: "Properties sold & rented",
     icon: Users
   },
   {
-    value: 500,
-    prefix: "₹",
-    suffix: " Cr+",
-    label: "Transactions",
-    sublabel: "Total property value closed",
+    value: 7,
+    suffix: "+",
+    label: "Years of Trust",
+    sublabel: "Serving Nashik since 2017",
+    icon: Clock
+  },
+  {
+    value: 5,
+    suffix: "",
+    label: "Google Rating",
+    sublabel: "Consistently rated excellent",
+    icon: Award
+  },
+  {
+    value: 120,
+    suffix: "+",
+    label: "Active Listings",
+    sublabel: "Premium properties available",
     icon: TrendingUp
   }
 ];
-const partnerBadges = [
-  "MagicBricks Listed",
-  "Housing.com Partner",
-  "Times Property",
-  "99acres Verified",
-  "RERA Registered"
-];
 function CountUp({
   target,
-  prefix: prefix2 = "",
   suffix: suffix2 = "",
-  isActive
+  isActive,
+  isDecimal
 }) {
   const [count, setCount] = reactExports.useState(0);
   reactExports.useEffect(() => {
@@ -28962,110 +28794,394 @@ function CountUp({
         setCount(target);
         clearInterval(timer);
       } else {
-        setCount(Math.floor(current));
+        setCount(
+          isDecimal ? Number.parseFloat(current.toFixed(1)) : Math.floor(current)
+        );
       }
     }, duration / steps);
     return () => clearInterval(timer);
-  }, [isActive, target]);
+  }, [isActive, target, isDecimal]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
-    prefix2,
-    count.toLocaleString(),
+    isDecimal ? count.toFixed(1) : count.toLocaleString(),
     suffix2
   ] });
 }
-function TrustSection() {
+function StatsSection() {
   const ref = reactExports.useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(
     "section",
     {
       ref,
-      className: "py-20 md:py-24 bg-card border-y border-border relative overflow-hidden",
-      "data-ocid": "trust_section",
+      className: "py-20 md:py-24 bg-[#0F0F0F] border-y border-[#C9A84C]/10 relative overflow-hidden",
+      "data-ocid": "stats_section",
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx(
           "div",
           {
-            className: "absolute inset-0 opacity-[0.03] pointer-events-none",
+            className: "absolute inset-0 opacity-[0.02] pointer-events-none",
             style: {
-              backgroundImage: "linear-gradient(oklch(0.62 0.15 85) 1px, transparent 1px), linear-gradient(90deg, oklch(0.62 0.15 85) 1px, transparent 1px)",
+              backgroundImage: "linear-gradient(#C9A84C 1px, transparent 1px), linear-gradient(90deg, #C9A84C 1px, transparent 1px)",
               backgroundSize: "40px 40px"
             }
           }
         ),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0", children: stats.map((stat, i) => {
+          const Icon2 = stat.icon;
+          return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            motion.div,
+            {
+              initial: { opacity: 0, y: 28 },
+              whileInView: { opacity: 1, y: 0 },
+              viewport: { once: true, margin: "-100px" },
+              transition: { duration: 0.55, delay: i * 0.1, ease: "easeOut" },
+              whileHover: { scale: 1.03 },
+              className: "text-center px-4 relative",
+              children: [
+                i > 0 && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "hidden md:block absolute left-0 top-1/2 -translate-y-1/2 w-px h-12 bg-[#C9A84C]/20" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex justify-center mb-3", children: /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-10 h-10 rounded-lg bg-[#C9A84C]/10 border border-[#C9A84C]/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-[18px] h-[18px] text-[#C9A84C]" }) }) }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-display text-4xl md:text-5xl text-[#C9A84C] mb-1 leading-none", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  CountUp,
+                  {
+                    target: stat.value,
+                    suffix: stat.suffix,
+                    isActive: isInView,
+                    isDecimal: stat.value === 5
+                  }
+                ) }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-[#F8F6F1] mb-0.5", children: stat.label }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-xs text-white/50", children: stat.sublabel })
+              ]
+            },
+            stat.label
+          );
+        }) }) })
+      ]
+    }
+  );
+}
+const testimonials = [
+  {
+    id: "test-001",
+    name: "Amit Patil",
+    role: "Business Owner",
+    propertyLabel: "Bought a Villa, Gangapur Road",
+    review: "Yeole Properties made our dream of owning a luxury villa in Nashik a reality. Their builder expertise gave us confidence in construction quality. Truly professional and transparent.",
+    rating: 5,
+    avatarInitials: "AP",
+    avatarHue: 30
+  },
+  {
+    id: "test-002",
+    name: "Sneha Deshmukh",
+    role: "IT Professional",
+    propertyLabel: "Purchased Apartment, Indira Nagar",
+    review: "As a first-time buyer, I was nervous about the process. Yeole Properties guided me through every step with patience. Their market knowledge of Nashik is exceptional.",
+    rating: 5,
+    avatarInitials: "SD",
+    avatarHue: 200
+  },
+  {
+    id: "test-003",
+    name: "Rahul Kadam",
+    role: "Property Investor",
+    propertyLabel: "Invested in Plot, Pathardi Phata",
+    review: "I've invested in multiple properties through Yeole Properties. Their understanding of Nashik's growth corridors helped me make profitable decisions every time.",
+    rating: 5,
+    avatarInitials: "RK",
+    avatarHue: 150
+  },
+  {
+    id: "test-004",
+    name: "Priya Sharma",
+    role: "NRI Buyer",
+    propertyLabel: "Bought Commercial Shop, College Road",
+    review: "Managing a purchase from abroad was seamless with Yeole Properties. Virtual tours, regular updates, and complete documentation support. Highly recommended for NRI buyers.",
+    rating: 5,
+    avatarInitials: "PS",
+    avatarHue: 260
+  },
+  {
+    id: "test-005",
+    name: "Vikram Joshi",
+    role: "Construction Client",
+    propertyLabel: "Built Custom Home, Mumbai Highway",
+    review: "Their construction team delivered our custom home on time and within budget. The quality of work exceeded our expectations. Builder + consultant model is a game changer.",
+    rating: 5,
+    avatarInitials: "VJ",
+    avatarHue: 320
+  },
+  {
+    id: "test-006",
+    name: "Meera Nair",
+    role: "Family Home Buyer",
+    propertyLabel: "Purchased 3 BHK, Indira Nagar",
+    review: "Found our perfect family home within our budget. The team's honesty and transparency stood out. No hidden costs, no pressure tactics. Just genuine guidance.",
+    rating: 5,
+    avatarInitials: "MN",
+    avatarHue: 95
+  }
+];
+const STAR_KEYS = ["s1", "s2", "s3", "s4", "s5"];
+function StarRating({ rating }) {
+  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex gap-0.5", children: STAR_KEYS.map((k, i) => /* @__PURE__ */ jsxRuntimeExports.jsx(
+    "svg",
+    {
+      className: `w-4 h-4 ${i < rating ? "text-[#C9A84C]" : "text-gray-300"}`,
+      fill: "currentColor",
+      viewBox: "0 0 20 20",
+      "aria-hidden": "true",
+      children: /* @__PURE__ */ jsxRuntimeExports.jsx("path", { d: "M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" })
+    },
+    k
+  )) });
+}
+function TestimonialsSection() {
+  const [currentIndex, setCurrentIndex] = reactExports.useState(0);
+  const intervalRef = reactExports.useRef(null);
+  const visibleCount = typeof window !== "undefined" && window.innerWidth >= 768 ? 3 : 1;
+  const maxIndex = Math.max(0, testimonials.length - visibleCount);
+  reactExports.useEffect(() => {
+    intervalRef.current = setInterval(() => {
+      setCurrentIndex((prev) => prev >= maxIndex ? 0 : prev + 1);
+    }, 4e3);
+    return () => {
+      if (intervalRef.current) clearInterval(intervalRef.current);
+    };
+  }, [maxIndex]);
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    "section",
+    {
+      id: "testimonials",
+      className: "py-24 md:py-32 bg-[#F8F6F1] overflow-hidden",
+      "data-ocid": "testimonials_section",
+      children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs(
+          motion.div,
+          {
+            initial: { opacity: 0, y: 20 },
+            whileInView: { opacity: 1, y: 0 },
+            viewport: { once: true },
+            transition: { duration: 0.6, ease: "easeOut" },
+            className: "mb-12 text-center",
+            children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "inline-block text-[#C9A84C] text-xs uppercase tracking-[0.3em] font-body mb-3", children: "CLIENT STORIES" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-[#0A0A0A] mb-4 leading-tight", children: "Trusted by Nashik's Most Discerning Property Buyers" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center justify-center gap-2 mt-4", children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-2xl font-display text-[#C9A84C]", children: "5.0/5" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(StarRating, { rating: 5 }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-sm text-gray-500 ml-2", children: [
+                  testimonials.length,
+                  "+ verified reviews"
+                ] })
+              ] })
+            ]
+          }
+        ),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "overflow-hidden", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+            motion.div,
+            {
+              className: "flex gap-6",
+              animate: { x: `-${currentIndex * (100 / visibleCount + 2)}%` },
+              transition: { duration: 0.6, ease: "easeInOut" },
+              children: testimonials.map((t, i) => /* @__PURE__ */ jsxRuntimeExports.jsx(
+                motion.div,
+                {
+                  initial: { opacity: 0, scale: 0.96 },
+                  whileInView: { opacity: 1, scale: 1 },
+                  viewport: { once: true, margin: "-60px" },
+                  transition: {
+                    duration: 0.45,
+                    delay: i * 0.06,
+                    ease: "easeOut"
+                  },
+                  className: "flex-shrink-0 w-full md:w-[calc(33.333%-1rem)]",
+                  "data-ocid": `testimonials.item.${i + 1}`,
+                  children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "bg-white shadow-lg rounded-2xl p-8 border border-gray-100 h-full hover:shadow-xl hover:border-[#C9A84C]/20 transition-all duration-300", children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(StarRating, { rating: t.rating }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-gray-700 italic my-5 leading-relaxed text-sm", children: [
+                      '"',
+                      t.review,
+                      '"'
+                    ] }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-3 mt-auto", children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "div",
+                        {
+                          className: "w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 border border-gray-200",
+                          style: {
+                            background: `radial-gradient(circle at 40% 40%, oklch(0.35 0.12 ${t.avatarHue}), oklch(0.18 0.04 ${t.avatarHue}))`
+                          },
+                          children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-display text-sm text-white", children: t.avatarInitials })
+                        }
+                      ),
+                      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-bold text-[#0A0A0A]", children: t.name }),
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "font-body text-xs text-gray-500", children: [
+                          t.role,
+                          " · ",
+                          t.propertyLabel
+                        ] })
+                      ] })
+                    ] })
+                  ] })
+                },
+                t.id
+              ))
+            }
+          ) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex justify-center gap-2 mt-8", children: Array.from({ length: maxIndex + 1 }).map((_, i) => /* @__PURE__ */ jsxRuntimeExports.jsx(
+            "button",
+            {
+              type: "button",
+              onClick: () => setCurrentIndex(i),
+              className: `w-2 h-2 rounded-full transition-all duration-300 ${i === currentIndex ? "bg-[#C9A84C] w-6" : "bg-gray-300 hover:bg-gray-400"}`,
+              "data-ocid": `testimonials.dot.${i + 1}`,
+              "aria-label": `Go to testimonial slide ${i + 1}`
+            },
+            `dot-${i}`
+          )) })
+        ] })
+      ] })
+    }
+  );
+}
+const features = [
+  {
+    icon: Star,
+    title: "Trusted Since 2017",
+    description: "Seven years of building trust in Nashik's real estate market with consistent excellence."
+  },
+  {
+    icon: Gem,
+    title: "5-Star Client Satisfaction",
+    description: "Our 5.0 Google rating reflects the premium experience we deliver to every client."
+  },
+  {
+    icon: Building2,
+    title: "Builder & Consultant Expertise",
+    description: "Dual identity as builders and consultants gives you unmatched property insights."
+  },
+  {
+    icon: ShieldCheck,
+    title: "Premium Property Guidance",
+    description: "Handpicked properties that meet our strict quality and investment criteria."
+  },
+  {
+    icon: FileCheck,
+    title: "Transparent Transactions",
+    description: "No hidden costs, no surprises. Complete transparency from first meeting to final handover."
+  },
+  {
+    icon: Headphones,
+    title: "24/7 Assistance",
+    description: "Round-the-clock support for urgent queries, site visits, and property emergencies."
+  }
+];
+function WhyChooseUsSection() {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "section",
+    {
+      className: "py-24 md:py-32 bg-[#F8F6F1] relative overflow-hidden",
+      "data-ocid": "why_choose_us_section",
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          "div",
+          {
+            className: "absolute inset-0 opacity-[0.02] pointer-events-none",
+            style: {
+              backgroundImage: "radial-gradient(circle at 1px 1px, #C9A84C 1px, transparent 0)",
+              backgroundSize: "32px 32px"
+            }
+          }
+        ),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0", children: stats.map((stat, i) => {
-            const Icon2 = stat.icon;
-            return /* @__PURE__ */ jsxRuntimeExports.jsxs(
-              motion.div,
-              {
-                initial: { opacity: 0, y: 20 },
-                whileInView: { opacity: 1, y: 0 },
-                viewport: { once: true, margin: "-100px" },
-                transition: { duration: 0.45, delay: i * 0.1 },
-                className: "text-center px-4 relative",
-                children: [
-                  i > 0 && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "hidden md:block absolute left-0 top-1/2 -translate-y-1/2 w-px h-12 bg-border" }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex justify-center mb-3", children: /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    Icon2,
-                    {
-                      className: "w-4.5 h-4.5 text-accent",
-                      style: { width: 18, height: 18 }
-                    }
-                  ) }) }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-display text-4xl md:text-5xl text-accent mb-1 leading-none", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    CountUp,
-                    {
-                      target: stat.value,
-                      prefix: stat.prefix ?? "",
-                      suffix: stat.suffix ?? "",
-                      isActive: isInView
-                    }
-                  ) }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-sm font-medium text-foreground mb-0.5", children: stat.label }),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "font-body text-xs text-muted-foreground", children: stat.sublabel })
-                ]
-              },
-              stat.label
-            );
-          }) }),
           /* @__PURE__ */ jsxRuntimeExports.jsxs(
             motion.div,
             {
-              initial: { opacity: 0, y: 12 },
+              initial: { opacity: 0, y: 20 },
               whileInView: { opacity: 1, y: 0 },
-              viewport: { once: true, margin: "-80px" },
-              transition: { duration: 0.45, delay: 0.4 },
-              className: "mt-12 pt-8 border-t border-border flex flex-wrap items-center justify-center gap-3",
+              viewport: { once: true },
+              transition: { duration: 0.6, ease: "easeOut" },
+              className: "text-center mb-16",
               children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-body text-xs text-muted-foreground mr-2 uppercase tracking-wider", children: "Trusted & Listed On:" }),
-                partnerBadges.map((badge) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  "span",
-                  {
-                    className: "font-body text-xs px-3 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary/40 hover:text-foreground transition-smooth",
-                    children: badge
-                  },
-                  badge
-                ))
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-xs uppercase tracking-[0.25em] text-[#C9A84C] mb-3", children: "Why Yeole Properties" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "font-display text-4xl md:text-5xl text-[#0A0A0A] mb-4 leading-tight", children: "The Yeole Advantage" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-base text-gray-600 max-w-xl mx-auto", children: "What sets us apart from ordinary brokers and makes us Nashik's trusted property partner." })
               ]
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6", children: features.map((feature, i) => {
+            const Icon2 = feature.icon;
+            return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+              motion.div,
+              {
+                initial: { opacity: 0, scale: 0.94, y: 16 },
+                whileInView: { opacity: 1, scale: 1, y: 0 },
+                viewport: { once: true, margin: "-80px" },
+                transition: {
+                  duration: 0.45,
+                  delay: i * 0.08,
+                  ease: "easeOut"
+                },
+                whileHover: { y: -6, transition: { duration: 0.3 } },
+                className: "p-6 bg-white shadow-lg border border-gray-100 rounded-xl hover:border-[#C9A84C]/30 hover:shadow-xl transition-all duration-300 group",
+                "data-ocid": `why_choose_us.item.${i + 1}`,
+                children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-12 h-12 rounded-xl bg-[#C9A84C]/10 border border-[#C9A84C]/20 flex items-center justify-center mb-4 group-hover:bg-[#C9A84C]/20 transition-colors", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon2, { className: "w-5 h-5 text-[#C9A84C]" }) }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "font-body text-base font-semibold text-[#0A0A0A] mb-2", children: feature.title }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "font-body text-sm text-gray-600 leading-relaxed", children: feature.description })
+                ]
+              },
+              feature.title
+            );
+          }) })
         ] })
       ]
     }
   );
 }
 function App() {
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs(Layout, { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx(HeroSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(TrustSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(PropertiesSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(LocationsSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(ServicesSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(DealsSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(TestimonialsSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(CtaSection, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(ContactSection, {})
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "bg-[#0A0A0A] text-[#F8F6F1]", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(Navbar, {}),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("main", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx(HeroSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(StatsSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(PropertiesSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(BuilderAdvantageSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(WhyChooseUsSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(LocationsSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(TestimonialsSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(AboutSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(ContactSection, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(FooterSection, {})
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(StickyMobileBar, {}),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs(
+      "a",
+      {
+        href: "https://wa.me/91XXXXXXXXXX",
+        target: "_blank",
+        rel: "noopener noreferrer",
+        className: "fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-200",
+        "data-ocid": "floating_whatsapp_button",
+        "aria-label": "Contact us on WhatsApp",
+        children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "sr-only", children: "Contact us on WhatsApp" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            "svg",
+            {
+              className: "w-7 h-7 text-white",
+              fill: "currentColor",
+              viewBox: "0 0 24 24",
+              "aria-hidden": "true",
+              children: /* @__PURE__ */ jsxRuntimeExports.jsx("path", { d: "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" })
+            }
+          )
+        ]
+      }
+    )
   ] });
 }
 BigInt.prototype.toJSON = function() {

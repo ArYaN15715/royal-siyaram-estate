@@ -1,99 +1,105 @@
-# Design Brief — Royal Siyaram Estate
+# Design Brief — Yeole Properties
 
-**Tone & Positioning:** Luxury refined, local authority, deal-making credibility. Premium South Delhi real estate brand positioning as trustworthy expert, not generic template.
+**Tone & Positioning:** Ultra-premium luxury real estate brand for Nashik, Maharashtra. Minimal luxury, cinematic layouts, glassmorphism accents, expensive and elite. Positioned as modern, builder-backed property consultancy serving premium buyers and investors.
 
-**Visual Intensity:** Showcase app — leverage visual richness through strong typography hierarchy, muted gold accents, smooth micro-interactions, and premium spacing.
+**Visual Intensity:** Showcase/landing app — cinematic hero, large property imagery, glassmorphism cards, gold accent highlights, smooth scroll reveals and hover animations. No heavy animations, only subtle and elegant micro-interactions.
 
 ## Palette
 
-| Token                 | Light (OKLCH) | Dark (OKLCH)  | Usage                                 |
-| --------------------- | ------------- | ------------- | ------------------------------------- |
-| Background            | `0.12 0 0`    | `0.12 0 0`    | Page background, primary surface      |
-| Card                  | `0.18 0 0`    | `0.18 0 0`    | Property cards, section backgrounds   |
-| Foreground (text)     | `0.96 0 0`    | `0.96 0 0`    | Body copy, primary text               |
-| Primary / Accent      | `0.62 0.15 85` | `0.62 0.15 85` | Muted gold — CTAs, highlights, icons |
-| Secondary            | `0.22 0 0`    | `0.22 0 0`    | Subtle surfaces, secondary emphasis   |
-| Muted / Tertiary     | `0.22 0 0`    | `0.22 0 0`    | Meta text, disabled states            |
-| Border               | `0.28 0.02 85` | `0.28 0.02 85` | Subtle warm border, minimal chroma   |
-| Destructive          | `0.55 0.22 25` | `0.55 0.22 25` | Error, alert                          |
-| Chart 1 (success)    | `0.65 0.18 152` | `0.65 0.18 152` | Positive, deal closed                |
+| Token                 | OKLCH         | Usage                                      |
+| --------------------- | ------------- | ------------------------------------------ |
+| Background (Deep)     | `0.05 0 0`    | Primary page background, dark luxury base  |
+| Background (Secondary)| `0.08 0 0`    | Card backgrounds, subtle elevation         |
+| Foreground (Text)     | `0.95 0 0`    | Primary text, high contrast on dark        |
+| Primary/Accent (Gold) | `0.56 0.16 84`| CTAs, highlights, price tags, shimmer      |
+| Secondary (Charcoal)  | `0.14 0 0`    | Subtle surfaces, secondary emphasis        |
+| Muted                 | `0.18 0 0`    | Meta text, disabled states, backgrounds    |
+| Border (Gold Tint)    | `0.16 0.03 84`| Glassmorphism frames, 1px borders          |
+| Trust (Emerald)       | `0.48 0.22 136`| Trust badges, security signals, icons      |
+| Destructive           | `0.55 0.22 25`| Error, alert states                        |
 
-**Contrast Verified:** All text meets AA+ standard. Muted gold primary (`0.62 0.15 85`) on dark background (`0.12 0 0`) achieves 5.8:1 contrast.
+**Contrast:** Gold (`0.56 0.16 84`) on dark backgrounds achieves 5.2:1 contrast (AA+). Text (`0.95 0 0`) on dark (`0.05 0 0`) achieves 18:1 contrast (AAA).
 
 ## Typography
 
-| Role        | Font                 | Weight | Scale      | Line Height |
-| ----------- | -------------------- | ------ | ---------- | ----------- |
-| Display H1  | Instrument Serif     | 400    | 3.5–4rem   | 1.2         |
-| Display H2  | Instrument Serif     | 400    | 2.5–3rem   | 1.25        |
-| Display H3  | Instrument Serif     | 400    | 1.75–2rem  | 1.3         |
-| Body        | DM Sans              | 400    | 1rem       | 1.6         |
-| Body Small  | DM Sans              | 400    | 0.875rem   | 1.6         |
-| Mono        | Geist Mono           | 400    | 0.875rem   | 1.5         |
+| Role        | Font             | Weight | Scale      | Line Height | Usage                        |
+| ----------- | ---------------- | ------ | ---------- | ----------- | ---------------------------- |
+| Display H1  | Playfair Display | 400    | 3.5–4rem   | 1.2         | Hero headline, section leads |
+| Display H2  | Playfair Display | 400    | 2.5–3rem   | 1.25        | Section headers, subheads    |
+| Display H3  | Playfair Display | 400    | 1.75–2rem  | 1.3         | Card titles, feature heads   |
+| Body        | Inter            | 400    | 1rem       | 1.6         | Primary body copy            |
+| Body Small  | Inter            | 400    | 0.875rem   | 1.6         | Meta, secondary text, dates  |
+| Mono        | Geist Mono       | 400    | 0.875rem   | 1.5         | Code, technical content      |
 
-**Pairing Strategy:** Serif (Instrument Serif) headings project premium authority and editorial sophistication. Sans-serif (DM Sans) body copy ensures high readability and modern approachability.
+**Pairing:** Playfair Display (serif) conveys premium authority and cinematic elegance. Inter (sans-serif) ensures modern readability and approachability for property details.
 
 ## Structural Zones
 
-| Zone             | Background    | Border         | Purpose                                      |
-| ---------------- | ------------- | --------------- | -------------------------------------------- |
-| Header / Nav     | `0.18 0 0`    | Bottom `0.28 0.02 85`, 1px | Sticky container, subtle warm divide       |
-| Hero             | `0.12 0 0`    | None            | Full-width image/gradient, serif headline   |
-| Section (odd)    | `0.12 0 0`    | None            | Primary content, max-width container        |
-| Section (even)   | `0.18 0 0`    | None            | Rhythmic alternation for visual separation |
-| Card             | `0.18 0 0`    | `0.28 0.02 85`, 1px | Property listings, shadow-luxury          |
-| Footer           | `0.18 0 0`    | Top `0.28 0.02 85`, 1px | Contact, links, minimal chrome          |
+| Zone              | Background    | Border               | Purpose                           |
+| ----------------- | ------------- | -------------------- | --------------------------------- |
+| Header/Nav        | `0.08 0 0`    | None/minimal         | Floating navbar, glassmorphic     |
+| Hero              | `0.05 0 0`    | None                 | Full-width cinematic image+text   |
+| Section (odd)     | `0.05 0 0`    | None                 | Primary content, max-width        |
+| Section (even)    | `0.08 0 0`    | None                 | Rhythmic alternation              |
+| Card (property)   | `0.08 0 0`    | `0.16 0.03 84` 1px   | Glassmorphism, gold border        |
+| Footer            | `0.08 0 0`    | Top `0.16 0.03 84`   | Contact info, dark luxury footer  |
 
 ## Spacing & Rhythm
 
-- **Vertical padding:** 80–120px per section (strict adherence)
-- **Horizontal padding:** 2rem mobile, 4rem desktop
-- **Gap (grid/flex):** 24px (cards), 32px (sections)
+- **Section padding:** 80–120px vertical; 2rem mobile, 4rem+ desktop horizontal
+- **Card grid:** 3–4 columns desktop, 1 mobile, 24px gap
 - **Type leading:** 1.2–1.6 depending on role
-- **Micro spacing:** 8px, 12px, 16px units
+- **Micro spacing:** 8px, 12px, 16px, 24px units (8px grid)
 
 ## Component Patterns
 
 **Buttons:**
-- Primary (muted gold): `bg-primary text-primary-foreground`, smooth hover scale (1.02), no shadow by default
-- Secondary (dark): `bg-card border-primary`, text-primary on hover
-- All buttons: `rounded-md`, `transition-smooth`
+- Primary: `bg-primary text-primary-foreground`, smooth hover scale (1.02), gold shimmer animation
+- Secondary: `bg-card border-primary text-foreground`, hover lift
+- All: `transition-smooth`, `rounded-md`
 
-**Cards:**
-- `bg-card border border-border rounded-md shadow-luxury`
-- Property cards: 4-column grid desktop, 2 mobile, featured image 60% height
-- Price/highlight: `text-accent` (muted gold)
+**Cards (Glassmorphism):**
+- `bg-opacity-8 backdrop-blur-20 border border-primary/30`
+- Property cards: large cinematic image 60% of card height, gold accent on price
+- Hover: translateY -4px, shadow increase, glow border
 
-**Links:**
-- `text-accent hover:opacity-80` with `transition-smooth`
-- Underline on hover (subtle, not default)
+**Links & CTAs:**
+- `text-accent hover:opacity-80 transition-smooth`
+- Underline on hover (subtle)
 
-**Search Bar:**
-- `bg-secondary border-border rounded-md`, placeholder `text-muted-foreground`, focus ring `ring-accent`
+## Motion & Micro-interactions
 
-## Motion
+| Element            | Duration | Easing                    | Effect                                    |
+| ------------------ | -------- | ------------------------- | ----------------------------------------- |
+| Hover (buttons)    | 0.2s     | ease-in-out               | Scale 1.02, shadow lift                   |
+| Hover (cards)      | 0.3s     | cubic-bezier(0.4,0,0.2,1) | translateY -4px, glow border, shadow up   |
+| Scroll entrance    | 0.5s     | ease-out                  | Fade-in + slide-up, stagger on cards      |
+| Gold shimmer (CTA) | 3s       | ease-in-out infinite      | Text-shadow pulse on primary buttons      |
 
-| Element            | Duration | Easing                | Effect                     |
-| ------------------ | -------- | --------------------- | -------------------------- |
-| Hover (buttons)    | 0.2s     | `ease-in-out`         | Scale 1.02 + opacity shift |
-| Hover (cards)      | 0.3s     | `cubic-bezier(0.4,0,0.2,1)` | Translate Y -2px, shadow increase |
-| Scroll entrance    | 0.5s     | `ease-out`            | Fade-in + slide-up        |
-| CTA emphasis       | 0.3s     | `ease-in-out`         | Gold accent highlight     |
+## Signature Details
 
-**Animation utilities:** `animate-fade-in`, `animate-slide-up` available via Tailwind.
+**Glassmorphism:** Subtle rgba white (8%) blur (20px) with gold border (1px, 30% opacity). Appears on property cards, floating widgets, and modal overlays.
 
-## Signature Detail
+**Gold Placement:** Accent on CTAs, price tags, trust icons, builder badges, highlights. Never on passive backgrounds. Conveys luxury and investment credibility.
 
-**Muted Gold Accent Placement:** Sparingly applied to primary actions (buttons, star ratings), section numbers ("500+"), location badges, and property highlights. Never on background or passive elements. Creates premium signal without visual clutter.
+**Large Cinematic Imagery:** Property photos prominent at 60%+ of viewable zone. Supports conversion-focused narrative.
+
+## Animation Utilities (Tailwind)
+
+- `animate-fade-in` — 0.3s opacity fade
+- `animate-slide-up` — 0.3s Y-translate + fade
+- `gold-shimmer` — 3s text-shadow pulse on gold text
 
 ## Constraints
 
-- **No bright gold:** Muted `0.62 0.15 85` only
-- **No template look:** Serif/sans-serif pairing, strict spacing, zero generic defaults
-- **No clutter:** Gold accents only on interactive/data-heavy zones
-- **Mobile-first:** Sticky header + CTA buttons, lazy-load images, 1-column property cards
-- **Dark theme only:** No light mode variant needed
+- **Dark theme only** — no light mode variant
+- **No bright gold** — muted `0.56 0.16 84` only
+- **Minimal animation** — scroll reveals and hover only, no auto-looping
+- **Premium spacing** — 80–120px sections, large breathing room
+- **Glassmorphism sparingly** — cards, floats, not entire sections
+- **Mobile-first** — sticky call/WhatsApp CTAs, 1-column property grid, touch-optimized buttons
+- **Cinematic feel** — large imagery, serif headlines, slow-fade animations
 
 ## Quality References
 
-Inspired by: Linear (refined minimalism), Stripe (trust + typography), Notion (hierarchy via weight/serif), Apple (breathing space and premium positioning).
+Inspired by: Luxury real estate platforms (Christie's International, Coldwell Banker Global Luxury), premium tech (Apple, Tesla), financial services (Goldman Sachs, JP Morgan wealth). Positioning: sophisticated, trustworthy, investment-grade, not flashy or template-like.

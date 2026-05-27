@@ -1,18 +1,14 @@
 export interface Property {
   id: string;
   title: string;
-  type:
-    | "Builder Floor"
-    | "Commercial Shop"
-    | "Office Space"
-    | "Residential Apartment";
+  type: string;
   location: string;
   price: string;
   area: string;
   tags: string[];
   description: string;
   imageUrl: string;
-  badge?: "New Listing" | "Hot Deal";
+  badge?: string;
 }
 
 export interface Deal {
